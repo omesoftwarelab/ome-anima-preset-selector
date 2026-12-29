@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "categories": [
+    {
+      "id": "cat-f073710fc3c53e8b168d9a05",
+      "name": "装飾品",
+      "order": 10
+    },
+    {
+      "id": "cat-72f8baef0e42c00f00882a17",
+      "name": "眼鏡・サングラス",
+      "order": 20
+    },
+    {
+      "id": "cat-5783c17bb4806d4d2d6d4d70",
+      "name": "帽子",
+      "order": 30
+    },
+    {
+      "id": "cat-0165a880b369613bc692a670",
+      "name": "耳飾り",
+      "order": 40
+    },
+    {
+      "id": "cat-db0f5247affd20ddeb834524",
+      "name": "首飾り・首元",
+      "order": 50
+    },
+    {
+      "id": "cat-47d2cb17cc9c779b68887efc",
+      "name": "手袋",
+      "order": 60
+    },
+    {
+      "id": "cat-a0b14782d75fe8f8ca6a561c",
+      "name": "バッグ",
+      "order": 70
+    }
+  ]
+}

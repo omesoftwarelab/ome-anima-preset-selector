@@ -1,0 +1,33 @@
+OME Anima Preset Selector — Asset licensing
+
+Source code and built-in JSON preset data are licensed under the MIT License
+in the LICENSE file.
+
+Bundled generated preview images in data/*/previews/ are dedicated to the
+public domain under Creative Commons CC0 1.0 Universal, to the extent that
+omesoftwarelab holds copyright and related rights in those images.
+
+CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+Legal code: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+This dedication does not grant rights held by third parties, including rights
+in trademarks, characters, or external models. User-created assets and local
+data in user_data/ are not covered by this dedication.
+
+External models and other third-party materials remain subject to their own
+licenses.
+
+
+日本語
+
+ソースコードおよび標準プリセットのJSONデータには、LICENSEに記載された
+MIT Licenseが適用されます。
+
+data/*/previews/ に同梱された生成サンプル画像は、omesoftwarelabが保有する
+著作権および関連する権利の範囲で、CC0 1.0 Universalにより
+パブリックドメインへ提供されます。
+
+第三者が保有する権利（商標、キャラクター、外部モデル等）は対象外です。
+user_data/ に保存される利用者自身のデータ・画像も対象外です。
+外部モデルおよび第三者の素材には、それぞれのライセンスが適用されます。

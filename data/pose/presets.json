@@ -1,0 +1,332 @@
+[
+  {
+    "id": "pose-001",
+    "style": "自然な立ち姿",
+    "category": "立ち姿",
+    "variant": 1,
+    "prompt": "standing, arms at sides",
+    "category_id": "cat-6518f6fc8c218014eb6e5407",
+    "order": 10,
+    "image": "pose-001.webp"
+  },
+  {
+    "id": "pose-002",
+    "style": "片足に重心をかける",
+    "category": "立ち姿",
+    "variant": 1,
+    "prompt": "standing, contrapposto, weight on one leg, hips tilted, one knee slightly bent, both feet flat on the ground, feet slightly apart",
+    "category_id": "cat-6518f6fc8c218014eb6e5407",
+    "order": 20,
+    "image": "pose-002.webp"
+  },
+  {
+    "id": "pose-004",
+    "style": "足を交差して立つ",
+    "category": "立ち姿",
+    "variant": 1,
+    "prompt": "standing, crossed legs",
+    "category_id": "cat-6518f6fc8c218014eb6e5407",
+    "order": 30,
+    "image": "pose-004.webp"
+  },
+  {
+    "id": "pose-006",
+    "style": "前かがみで立つ",
+    "category": "立ち姿",
+    "variant": 1,
+    "prompt": "standing, leaning forward, bending forward at the waist, upper body tilted forward, head raised",
+    "category_id": "cat-6518f6fc8c218014eb6e5407",
+    "order": 40,
+    "image": "pose-006.webp"
+  },
+  {
+    "id": "pose-007",
+    "style": "椅子に座る",
+    "category": "座り姿",
+    "variant": 1,
+    "prompt": "sitting, chair, upright seated posture",
+    "category_id": "cat-c75bb81009ecbd1ae5fef811",
+    "order": 50,
+    "image": "pose-007.webp"
+  },
+  {
+    "id": "pose-008",
+    "style": "足を組んで座る",
+    "category": "座り姿",
+    "variant": 1,
+    "prompt": "sitting, chair, crossed legs",
+    "category_id": "cat-c75bb81009ecbd1ae5fef811",
+    "order": 60,
+    "image": "pose-008.webp"
+  },
+  {
+    "id": "pose-011",
+    "style": "あぐら",
+    "category": "座り姿",
+    "variant": 1,
+    "prompt": "sitting, indian style, sitting cross-legged on the floor",
+    "category_id": "cat-c75bb81009ecbd1ae5fef811",
+    "order": 70,
+    "image": "pose-011.webp"
+  },
+  {
+    "id": "pose-012",
+    "style": "体育座り",
+    "category": "座り姿",
+    "variant": 1,
+    "prompt": "sitting, knees up, hugging own legs",
+    "category_id": "cat-c75bb81009ecbd1ae5fef811",
+    "order": 80,
+    "image": "pose-012.webp"
+  },
+  {
+    "id": "pose-013",
+    "style": "横座り",
+    "category": "座り姿",
+    "variant": 1,
+    "prompt": "sitting, yokozuwari, both legs folded to one side",
+    "category_id": "cat-c75bb81009ecbd1ae5fef811",
+    "order": 90,
+    "image": "pose-013.webp"
+  },
+  {
+    "id": "pose-014",
+    "style": "歩く",
+    "category": "移動・運動",
+    "variant": 1,
+    "prompt": "walking, mid-stride",
+    "category_id": "cat-8018eaed03bd3e0d63ec524b",
+    "order": 100,
+    "image": "pose-014.webp"
+  },
+  {
+    "id": "pose-015",
+    "style": "走る",
+    "category": "移動・運動",
+    "variant": 1,
+    "prompt": "running, sprinting, long running stride, leaning forward, one leg reaching forward and the other extended backward, arms pumping, elbows bent",
+    "category_id": "cat-8018eaed03bd3e0d63ec524b",
+    "order": 110,
+    "image": "pose-015.webp"
+  },
+  {
+    "id": "pose-016",
+    "style": "ジャンプ",
+    "category": "移動・運動",
+    "variant": 1,
+    "prompt": "jumping, midair, both feet off the ground",
+    "category_id": "cat-8018eaed03bd3e0d63ec524b",
+    "order": 120,
+    "image": "pose-016.webp"
+  },
+  {
+    "id": "pose-018",
+    "style": "振り返る",
+    "category": "移動・運動",
+    "variant": 1,
+    "prompt": "turning around, looking back, torso twisted",
+    "category_id": "cat-8018eaed03bd3e0d63ec524b",
+    "order": 130,
+    "image": "pose-018.webp"
+  },
+  {
+    "id": "pose-019",
+    "style": "片足を蹴り上げる",
+    "category": "移動・運動",
+    "variant": 1,
+    "prompt": "kicking, high kick, one leg extended upward",
+    "category_id": "cat-8018eaed03bd3e0d63ec524b",
+    "order": 140,
+    "image": "pose-019.webp"
+  },
+  {
+    "id": "pose-020",
+    "style": "腰に手を当てる",
+    "category": "手・腕の動作",
+    "variant": 1,
+    "prompt": "hands on own hips",
+    "category_id": "cat-4f73b7d452caefffe9f483f2",
+    "order": 150,
+    "image": "pose-020.webp"
+  },
+  {
+    "id": "pose-021",
+    "style": "腕を組む",
+    "category": "手・腕の動作",
+    "variant": 1,
+    "prompt": "crossed arms",
+    "category_id": "cat-4f73b7d452caefffe9f483f2",
+    "order": 160,
+    "image": "pose-021.webp"
+  },
+  {
+    "id": "pose-022",
+    "style": "背中に手を回す",
+    "category": "手・腕の動作",
+    "variant": 1,
+    "prompt": "arms behind back, hands clasped behind back",
+    "category_id": "cat-4f73b7d452caefffe9f483f2",
+    "order": 170,
+    "image": "pose-022.webp"
+  },
+  {
+    "id": "pose-023",
+    "style": "両腕を上げる",
+    "category": "手・腕の動作",
+    "variant": 1,
+    "prompt": "arms up, both arms raised diagonally overhead, straight arms, open hands, hands spread far apart",
+    "category_id": "cat-4f73b7d452caefffe9f483f2",
+    "order": 180,
+    "image": "pose-023.webp"
+  },
+  {
+    "id": "pose-024",
+    "style": "手を振る",
+    "category": "手・腕の動作",
+    "variant": 1,
+    "prompt": "waving, one hand raised, open hand",
+    "category_id": "cat-4f73b7d452caefffe9f483f2",
+    "order": 190,
+    "image": "pose-024.webp"
+  },
+  {
+    "id": "pose-025",
+    "style": "ピースサイン",
+    "category": "手・腕の動作",
+    "variant": 1,
+    "prompt": "v, peace sign, index and middle fingers extended",
+    "category_id": "cat-4f73b7d452caefffe9f483f2",
+    "order": 200,
+    "image": "pose-025.webp"
+  },
+  {
+    "id": "pose-026",
+    "style": "指をさす",
+    "category": "手・腕の動作",
+    "variant": 1,
+    "prompt": "pointing, pointing with index finger",
+    "category_id": "cat-4f73b7d452caefffe9f483f2",
+    "order": 210,
+    "image": "pose-026.webp"
+  },
+  {
+    "id": "pose-027",
+    "style": "敬礼",
+    "category": "手・腕の動作",
+    "variant": 1,
+    "prompt": "salute, one hand at forehead",
+    "category_id": "cat-4f73b7d452caefffe9f483f2",
+    "order": 220,
+    "image": "pose-027.webp"
+  },
+  {
+    "id": "pose-028",
+    "style": "頬に手を当てる",
+    "category": "手・腕の動作",
+    "variant": 1,
+    "prompt": "hand on own cheek",
+    "category_id": "cat-4f73b7d452caefffe9f483f2",
+    "order": 230,
+    "image": "pose-028.webp"
+  },
+  {
+    "id": "pose-029",
+    "style": "両手を合わせる",
+    "category": "手・腕の動作",
+    "variant": 1,
+    "prompt": "palms together, hands together in front of chest",
+    "category_id": "cat-4f73b7d452caefffe9f483f2",
+    "order": 240,
+    "image": "pose-029.webp"
+  },
+  {
+    "id": "pose-030",
+    "style": "しゃがむ",
+    "category": "その他の姿勢",
+    "variant": 1,
+    "prompt": "squatting, knees bent",
+    "category_id": "cat-3c28e960f4d876bb13dadded",
+    "order": 250,
+    "image": "pose-030.webp"
+  },
+  {
+    "id": "pose-031",
+    "style": "片膝をつく",
+    "category": "その他の姿勢",
+    "variant": 1,
+    "prompt": "kneeling, on one knee",
+    "category_id": "cat-3c28e960f4d876bb13dadded",
+    "order": 260,
+    "image": "pose-031.webp"
+  },
+  {
+    "id": "pose-034",
+    "style": "うつ伏せに寝る",
+    "category": "その他の姿勢",
+    "variant": 1,
+    "prompt": "lying, on stomach",
+    "category_id": "cat-3c28e960f4d876bb13dadded",
+    "order": 270,
+    "image": "pose-034.webp"
+  },
+  {
+    "id": "pose-035",
+    "style": "横向きに寝る",
+    "category": "その他の姿勢",
+    "variant": 1,
+    "prompt": "lying, on side",
+    "category_id": "cat-3c28e960f4d876bb13dadded",
+    "order": 280,
+    "image": "pose-035.webp"
+  },
+  {
+    "id": "pose-036",
+    "style": "お辞儀",
+    "category": "演出的なポーズ",
+    "variant": 1,
+    "prompt": "bowing, standing bow, bending forward at the waist, legs straight, feet together, arms straight at sides, head lowered",
+    "category_id": "cat-f4664aff6e90f4f81ed6d17a",
+    "order": 290,
+    "image": "pose-036.webp"
+  },
+  {
+    "id": "pose-037",
+    "style": "伸びをする",
+    "category": "演出的なポーズ",
+    "variant": 1,
+    "prompt": "stretching, arms up, hands clasped overhead",
+    "category_id": "cat-f4664aff6e90f4f81ed6d17a",
+    "order": 300,
+    "image": "pose-037.webp"
+  },
+  {
+    "id": "pose-038",
+    "style": "両腕を広げる",
+    "category": "演出的なポーズ",
+    "variant": 1,
+    "prompt": "outstretched arms, both arms spread to the sides",
+    "category_id": "cat-f4664aff6e90f4f81ed6d17a",
+    "order": 310,
+    "image": "pose-038.webp"
+  },
+  {
+    "id": "pose-039",
+    "style": "片足立ち",
+    "category": "演出的なポーズ",
+    "variant": 1,
+    "prompt": "standing on one leg, leg up, one knee bent",
+    "category_id": "cat-f4664aff6e90f4f81ed6d17a",
+    "order": 320,
+    "image": "pose-039.webp"
+  },
+  {
+    "id": "pose-040",
+    "style": "頭の後ろで両手を組む",
+    "category": "演出的なポーズ",
+    "variant": 1,
+    "prompt": "arms behind head, hands clasped behind head, elbows out",
+    "category_id": "cat-f4664aff6e90f4f81ed6d17a",
+    "order": 330,
+    "image": "pose-040.webp"
+  }
+]

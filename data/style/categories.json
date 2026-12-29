@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "categories": [
+    {
+      "id": "cat-abd3a2b7359f01ae2b7614b3",
+      "name": "アニメ・イラスト系",
+      "order": 10
+    },
+    {
+      "id": "cat-d4acdca326fb79be68350857",
+      "name": "絵画・アナログ画材系",
+      "order": 20
+    },
+    {
+      "id": "cat-8f09a00a8ff86fd6533342ea",
+      "name": "線画・グラフィック系",
+      "order": 30
+    },
+    {
+      "id": "cat-4b090f9525a34c42e523bc68",
+      "name": "美術様式・伝統芸術系",
+      "order": 40
+    },
+    {
+      "id": "cat-fb8cbf05b1726aaa93e1eb20",
+      "name": "デジタル・特殊表現系",
+      "order": 50
+    }
+  ]
+}

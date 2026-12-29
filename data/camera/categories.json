@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "categories": [
+    {
+      "id": "cat-d963486c94a15fa2e394fa71",
+      "name": "カメラ方向",
+      "order": 10
+    },
+    {
+      "id": "cat-76148e170a9d85fb05423993",
+      "name": "カメラ角度",
+      "order": 20
+    }
+  ]
+}

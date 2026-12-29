@@ -1,0 +1,102 @@
+[
+  {
+    "id": "camera-001",
+    "style": "正面",
+    "category": "カメラ方向",
+    "variant": 1,
+    "prompt": "front view, front-facing body, shoulders facing directly forward",
+    "category_id": "cat-d963486c94a15fa2e394fa71",
+    "order": 10,
+    "image": "camera-001.webp"
+  },
+  {
+    "id": "camera-002",
+    "style": "斜め前",
+    "category": "カメラ方向",
+    "variant": 1,
+    "prompt": "three-quarter view",
+    "category_id": "cat-d963486c94a15fa2e394fa71",
+    "order": 15,
+    "image": "camera-002.webp"
+  },
+  {
+    "id": "camera-003",
+    "style": "真横",
+    "category": "カメラ方向",
+    "variant": 1,
+    "prompt": "side view, profile, camera directly beside the subject",
+    "category_id": "cat-d963486c94a15fa2e394fa71",
+    "order": 20,
+    "image": "camera-003.webp"
+  },
+  {
+    "id": "camera-004",
+    "style": "斜め後ろ",
+    "category": "カメラ方向",
+    "variant": 1,
+    "prompt": "three-quarter rear view, from behind, back and one side of body visible, partial side profile",
+    "category_id": "cat-d963486c94a15fa2e394fa71",
+    "order": 30,
+    "image": "camera-004.webp"
+  },
+  {
+    "id": "camera-005",
+    "style": "真後ろ",
+    "category": "カメラ方向",
+    "variant": 1,
+    "prompt": "from behind, rear view, camera directly behind the subject",
+    "category_id": "cat-d963486c94a15fa2e394fa71",
+    "order": 40,
+    "image": "camera-005.webp"
+  },
+  {
+    "id": "camera-006",
+    "style": "水平・目線の高さ",
+    "category": "カメラ角度",
+    "variant": 1,
+    "prompt": "eye-level shot",
+    "category_id": "cat-76148e170a9d85fb05423993",
+    "order": 45,
+    "image": "camera-006.webp"
+  },
+  {
+    "id": "camera-008",
+    "style": "あおり",
+    "category": "カメラ角度",
+    "variant": 1,
+    "prompt": "from below, low angle, camera looking upward at the subject",
+    "category_id": "cat-76148e170a9d85fb05423993",
+    "order": 50,
+    "image": "camera-008.webp"
+  },
+  {
+    "id": "camera-010",
+    "style": "地面付近からのあおり",
+    "category": "カメラ角度",
+    "variant": 1,
+    "prompt": "from directly below, camera pointing straight up",
+    "category_id": "cat-76148e170a9d85fb05423993",
+    "order": 52,
+    "image": "camera-010.webp"
+  },
+  {
+    "id": "camera-020",
+    "style": "俯瞰",
+    "category": "カメラ角度",
+    "variant": 1,
+    "prompt": "from above, high angle, camera looking diagonally downward at the subject",
+    "category_id": "cat-76148e170a9d85fb05423993",
+    "order": 55,
+    "image": "camera-020.webp"
+  },
+  {
+    "id": "camera-011",
+    "style": "傾いたカメラ",
+    "category": "カメラ角度",
+    "variant": 1,
+    "prompt": "dutch angle, tilted camera, slanted horizon",
+    "category_id": "cat-76148e170a9d85fb05423993",
+    "order": 60,
+    "image": "camera-011.webp"
+  }
+]

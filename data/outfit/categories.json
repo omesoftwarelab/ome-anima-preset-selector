@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "categories": [
+    {
+      "id": "cat-8a64226fdd41eaf970de1caf",
+      "name": "日常・カジュアル",
+      "order": 10
+    },
+    {
+      "id": "cat-37607fc9b72ef7fa9cc8fc03",
+      "name": "フォーマル・制服",
+      "order": 20
+    },
+    {
+      "id": "cat-4b323ac64f66bca9814577a3",
+      "name": "ファッション",
+      "order": 30
+    },
+    {
+      "id": "cat-b408cc4d3a46947b6a8df87b",
+      "name": "スポーツ・季節衣装",
+      "order": 40
+    },
+    {
+      "id": "cat-e12b0fd9d38555482675d7d5",
+      "name": "職業衣装",
+      "order": 50
+    },
+    {
+      "id": "cat-9552ade79fe32f5f4508cdb6",
+      "name": "伝統衣装",
+      "order": 60
+    }
+  ]
+}

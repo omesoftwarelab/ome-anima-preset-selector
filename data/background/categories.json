@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "categories": [
+    {
+      "id": "cat-8345b1d3765e0e7d7de10576",
+      "name": "住宅・生活空間",
+      "order": 10
+    },
+    {
+      "id": "cat-1de5ca74d1c78fb6cc8071ae",
+      "name": "学校",
+      "order": 20
+    },
+    {
+      "id": "cat-5daa869f1f88434fe345670e",
+      "name": "店舗・公共施設",
+      "order": 30
+    },
+    {
+      "id": "cat-5632e6d9672778d8f1a4a334",
+      "name": "街・交通",
+      "order": 40
+    },
+    {
+      "id": "cat-5cbe560a1163031888ae6917",
+      "name": "自然・風景",
+      "order": 50
+    },
+    {
+      "id": "cat-869a28b85adb1f90c6ff3dc7",
+      "name": "伝統・ファンタジー・SF",
+      "order": 60
+    },
+    {
+      "id": "cat-c6c825541874ac3998afdaae",
+      "name": "シンプル背景",
+      "order": 70
+    }
+  ]
+}

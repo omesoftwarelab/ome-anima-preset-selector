@@ -1,0 +1,182 @@
+[
+  {
+    "id": "expression-001",
+    "style": "無表情",
+    "category": "喜び",
+    "variant": 1,
+    "prompt": "expressionless, neutral expression, relaxed eyebrows, relaxed open eyes, closed mouth, straight relaxed lips",
+    "category_id": "cat-c4a70298a516ea785c666dff",
+    "order": 10,
+    "image": "expression-001.webp"
+  },
+  {
+    "id": "expression-002",
+    "style": "微笑み",
+    "category": "喜び",
+    "variant": 1,
+    "prompt": "gentle smile, closed mouth, slightly raised mouth corners, relaxed open eyes",
+    "category_id": "cat-c4a70298a516ea785c666dff",
+    "order": 20,
+    "image": "expression-002.webp"
+  },
+  {
+    "id": "expression-003",
+    "style": "歯を見せた笑顔",
+    "category": "喜び",
+    "variant": 1,
+    "prompt": "toothy smile, upper teeth visible, raised mouth corners, open eyes",
+    "category_id": "cat-c4a70298a516ea785c666dff",
+    "order": 30,
+    "image": "expression-003.webp"
+  },
+  {
+    "id": "expression-005",
+    "style": "大笑い",
+    "category": "喜び",
+    "variant": 1,
+    "prompt": "laughing, wide open mouth, eyes squeezed shut, raised cheeks, joyful laughter",
+    "category_id": "cat-c4a70298a516ea785c666dff",
+    "order": 40,
+    "image": "expression-005.webp"
+  },
+  {
+    "id": "expression-006",
+    "style": "目を閉じた笑顔",
+    "category": "喜び",
+    "variant": 1,
+    "prompt": "closed eyes, closed-mouth smile, gently raised mouth corners, relaxed eyebrows",
+    "category_id": "cat-c4a70298a516ea785c666dff",
+    "order": 50,
+    "image": "expression-006.webp"
+  },
+  {
+    "id": "expression-007",
+    "style": "片側の口角を上げた笑み",
+    "category": "喜び",
+    "variant": 1,
+    "prompt": "smirk, asymmetrical closed-mouth smile, one corner of the mouth raised, relaxed eyes",
+    "category_id": "cat-c4a70298a516ea785c666dff",
+    "order": 60,
+    "image": "expression-007.webp"
+  },
+  {
+    "id": "expression-008",
+    "style": "怒り",
+    "category": "怒り・不満",
+    "variant": 1,
+    "prompt": "angry, frown, furrowed eyebrows, eyebrows drawn together and lowered, closed mouth with downturned corners",
+    "category_id": "cat-4bf4e201543a128521589d3e",
+    "order": 70,
+    "image": "expression-008.webp"
+  },
+  {
+    "id": "expression-011",
+    "style": "不機嫌",
+    "category": "怒り・不満",
+    "variant": 1,
+    "prompt": "sulking, pout, protruding lower lip, slightly furrowed eyebrows, half-lidded eyes",
+    "category_id": "cat-4bf4e201543a128521589d3e",
+    "order": 80,
+    "image": "expression-011.webp"
+  },
+  {
+    "id": "expression-013",
+    "style": "悲しい表情",
+    "category": "悲しみ",
+    "variant": 1,
+    "prompt": "sad, raised inner eyebrows, lowered eyelids, downturned mouth corners, closed mouth",
+    "category_id": "cat-ba472110e933a2817f4aa6f6",
+    "order": 90,
+    "image": "expression-013.webp"
+  },
+  {
+    "id": "expression-015",
+    "style": "涙を流す",
+    "category": "悲しみ",
+    "variant": 1,
+    "prompt": "crying, tears streaming down both cheeks, open eyes, raised inner eyebrows, closed downturned mouth",
+    "category_id": "cat-ba472110e933a2817f4aa6f6",
+    "order": 100,
+    "image": "expression-015.webp"
+  },
+  {
+    "id": "expression-016",
+    "style": "号泣",
+    "category": "悲しみ",
+    "variant": 1,
+    "prompt": "sobbing, crying, heavy tears streaming down the cheeks, eyes squeezed shut, wide open mouth",
+    "category_id": "cat-ba472110e933a2817f4aa6f6",
+    "order": 110,
+    "image": "expression-016.webp"
+  },
+  {
+    "id": "expression-017",
+    "style": "驚き",
+    "category": "驚き・恐怖",
+    "variant": 1,
+    "prompt": "surprised, wide eyes, raised eyebrows, small round open mouth",
+    "category_id": "cat-aab6efc41ddb2076d2ce3d64",
+    "order": 120,
+    "image": "expression-017.webp"
+  },
+  {
+    "id": "expression-021",
+    "style": "心配",
+    "category": "驚き・恐怖",
+    "variant": 1,
+    "prompt": "worried, raised inner eyebrows, eyebrows drawn together, tense open eyes, lips pressed together",
+    "category_id": "cat-aab6efc41ddb2076d2ce3d64",
+    "order": 130,
+    "image": "expression-021.webp"
+  },
+  {
+    "id": "expression-022",
+    "style": "照れ",
+    "category": "照れ・緊張",
+    "variant": 1,
+    "prompt": "shy smile, blush, rosy cheeks, averted eyes, small closed-mouth smile",
+    "category_id": "cat-5542e66e7c4e21bdbcc4a7e9",
+    "order": 140,
+    "image": "expression-022.webp"
+  },
+  {
+    "id": "expression-025",
+    "style": "恥ずかしそうな表情",
+    "category": "照れ・緊張",
+    "variant": 1,
+    "prompt": "embarrassed, heavy blush, averted eyes, raised inner eyebrows, small downturned closed mouth",
+    "category_id": "cat-5542e66e7c4e21bdbcc4a7e9",
+    "order": 150,
+    "image": "expression-025.webp"
+  },
+  {
+    "id": "expression-026",
+    "style": "ウインク",
+    "category": "その他",
+    "variant": 1,
+    "prompt": "wink, one eye closed, other eye open, small smile",
+    "category_id": "cat-5dbee1e6fd32cb474c185c54",
+    "order": 160,
+    "image": "expression-026.webp"
+  },
+  {
+    "id": "expression-027",
+    "style": "退屈",
+    "category": "その他",
+    "variant": 1,
+    "prompt": "bored, half-lidded eyes, flat eyebrows, slightly downturned closed mouth, uninterested expression",
+    "category_id": "cat-5dbee1e6fd32cb474c185c54",
+    "order": 170,
+    "image": "expression-027.webp"
+  },
+  {
+    "id": "expression-028",
+    "style": "あくび",
+    "category": "その他",
+    "variant": 1,
+    "prompt": "sleepy, drooping eyelids, yawning, open mouth, relaxed eyebrows",
+    "category_id": "cat-5dbee1e6fd32cb474c185c54",
+    "order": 180,
+    "image": "expression-028.webp"
+  }
+]

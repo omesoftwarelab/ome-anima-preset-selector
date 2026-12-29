@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "categories": [
+    {
+      "id": "cat-c4a70298a516ea785c666dff",
+      "name": "喜び",
+      "order": 10
+    },
+    {
+      "id": "cat-4bf4e201543a128521589d3e",
+      "name": "怒り・不満",
+      "order": 20
+    },
+    {
+      "id": "cat-ba472110e933a2817f4aa6f6",
+      "name": "悲しみ",
+      "order": 30
+    },
+    {
+      "id": "cat-aab6efc41ddb2076d2ce3d64",
+      "name": "驚き・恐怖",
+      "order": 40
+    },
+    {
+      "id": "cat-5542e66e7c4e21bdbcc4a7e9",
+      "name": "照れ・緊張",
+      "order": 50
+    },
+    {
+      "id": "cat-5dbee1e6fd32cb474c185c54",
+      "name": "その他",
+      "order": 60
+    }
+  ]
+}

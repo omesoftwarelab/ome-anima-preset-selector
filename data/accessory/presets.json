@@ -1,0 +1,262 @@
+[
+  {
+    "id": "accessory-001",
+    "style": "眼鏡",
+    "category": "眼鏡・サングラス",
+    "variant": 1,
+    "prompt": "glasses, clear prescription glasses, simple thin frames, glasses worn on the face",
+    "category_id": "cat-72f8baef0e42c00f00882a17",
+    "order": 10,
+    "image": "accessory-001.webp"
+  },
+  {
+    "id": "accessory-011",
+    "style": "太縁の長方形眼鏡",
+    "category": "眼鏡・サングラス",
+    "variant": 1,
+    "prompt": "glasses, thick rectangular full-rim frames, clear lenses",
+    "image": "accessory-011.webp",
+    "category_id": "cat-72f8baef0e42c00f00882a17",
+    "order": 20
+  },
+  {
+    "id": "accessory-012",
+    "style": "丸眼鏡",
+    "category": "眼鏡・サングラス",
+    "variant": 1,
+    "prompt": "round eyewear, glasses, thin round metal frames, clear lenses",
+    "image": "accessory-012.webp",
+    "category_id": "cat-72f8baef0e42c00f00882a17",
+    "order": 30
+  },
+  {
+    "id": "accessory-002",
+    "style": "サングラス",
+    "category": "眼鏡・サングラス",
+    "variant": 1,
+    "prompt": "sunglasses, dark tinted lenses, sunglasses worn over the eyes",
+    "category_id": "cat-72f8baef0e42c00f00882a17",
+    "order": 40,
+    "image": "accessory-002.webp"
+  },
+  {
+    "id": "accessory-013",
+    "style": "アビエイターサングラス",
+    "category": "眼鏡・サングラス",
+    "variant": 1,
+    "prompt": "aviator sunglasses, teardrop-shaped tinted lenses, thin metal frames, double bridge",
+    "image": "accessory-013.webp",
+    "category_id": "cat-72f8baef0e42c00f00882a17",
+    "order": 50
+  },
+  {
+    "id": "accessory-014",
+    "style": "丸型サングラス",
+    "category": "眼鏡・サングラス",
+    "variant": 1,
+    "prompt": "round sunglasses, round tinted lenses, round full-rim frames",
+    "image": "accessory-014.webp",
+    "category_id": "cat-72f8baef0e42c00f00882a17",
+    "order": 60
+  },
+  {
+    "id": "accessory-003",
+    "style": "キャップ",
+    "category": "帽子",
+    "variant": 1,
+    "prompt": "baseball cap, curved visor, fitted cap worn on the head",
+    "category_id": "cat-5783c17bb4806d4d2d6d4d70",
+    "order": 70,
+    "image": "accessory-003.webp"
+  },
+  {
+    "id": "accessory-004",
+    "style": "ベレー帽",
+    "category": "帽子",
+    "variant": 1,
+    "prompt": "beret, soft round flat cap, beret worn on the head",
+    "category_id": "cat-5783c17bb4806d4d2d6d4d70",
+    "order": 80,
+    "image": "accessory-004.webp"
+  },
+  {
+    "id": "accessory-005",
+    "style": "麦わら帽子",
+    "category": "帽子",
+    "variant": 1,
+    "prompt": "straw hat, woven straw brim, wide-brimmed straw hat worn on the head",
+    "category_id": "cat-5783c17bb4806d4d2d6d4d70",
+    "order": 90,
+    "image": "accessory-005.webp"
+  },
+  {
+    "id": "accessory-015",
+    "style": "ニット帽",
+    "category": "帽子",
+    "variant": 1,
+    "prompt": "beanie, knitted ribbed cap, folded cuff, close-fitting hat worn on the head",
+    "image": "accessory-015.webp",
+    "category_id": "cat-5783c17bb4806d4d2d6d4d70",
+    "order": 100
+  },
+  {
+    "id": "accessory-016",
+    "style": "バケットハット",
+    "category": "帽子",
+    "variant": 1,
+    "prompt": "bucket hat, soft fabric hat, downward-sloping brim all around, flat crown",
+    "image": "accessory-016.webp",
+    "category_id": "cat-5783c17bb4806d4d2d6d4d70",
+    "order": 110
+  },
+  {
+    "id": "accessory-017",
+    "style": "キャスケット",
+    "category": "帽子",
+    "variant": 1,
+    "prompt": "newsboy cap, eight-panel soft cloth cap, rounded puffed top, short curved brim at the front",
+    "image": "accessory-017.webp",
+    "category_id": "cat-5783c17bb4806d4d2d6d4d70",
+    "order": 120
+  },
+  {
+    "id": "accessory-009",
+    "style": "ドロップイヤリング",
+    "category": "耳飾り",
+    "variant": 1,
+    "prompt": "earrings, matching dangling drop earrings on both ears, clearly visible earrings hanging below the earlobes",
+    "category_id": "cat-0165a880b369613bc692a670",
+    "order": 130,
+    "image": "accessory-009.webp"
+  },
+  {
+    "id": "accessory-018",
+    "style": "フープイヤリング",
+    "category": "耳飾り",
+    "variant": 1,
+    "prompt": "hoop earrings, matching circular hoop earrings hanging from both earlobes",
+    "image": "accessory-018.webp",
+    "category_id": "cat-0165a880b369613bc692a670",
+    "order": 140
+  },
+  {
+    "id": "accessory-019",
+    "style": "スタッドイヤリング",
+    "category": "耳飾り",
+    "variant": 1,
+    "prompt": "stud earrings, matching small round studs attached directly to both earlobes",
+    "image": "accessory-019.webp",
+    "category_id": "cat-0165a880b369613bc692a670",
+    "order": 150
+  },
+  {
+    "id": "accessory-006",
+    "style": "マフラー",
+    "category": "首飾り・首元",
+    "variant": 1,
+    "prompt": "scarf, knitted scarf wrapped around the neck, ends hanging down naturally",
+    "category_id": "cat-db0f5247affd20ddeb834524",
+    "order": 160,
+    "image": "accessory-006.webp"
+  },
+  {
+    "id": "accessory-020",
+    "style": "シルクスカーフ",
+    "category": "首飾り・首元",
+    "variant": 1,
+    "prompt": "silk scarf, small smooth fabric neck scarf, wrapped close around the neck, tied knot and short ends",
+    "image": "accessory-020.webp",
+    "category_id": "cat-db0f5247affd20ddeb834524",
+    "order": 170
+  },
+  {
+    "id": "accessory-021",
+    "style": "チョーカー",
+    "category": "首飾り・首元",
+    "variant": 1,
+    "prompt": "choker, narrow band fitted closely around the base of the neck",
+    "image": "accessory-021.webp",
+    "category_id": "cat-db0f5247affd20ddeb834524",
+    "order": 180
+  },
+  {
+    "id": "accessory-008",
+    "style": "ネックレス",
+    "category": "首飾り・首元",
+    "variant": 1,
+    "prompt": "necklace, thin chain necklace, small pendant resting against the upper chest",
+    "category_id": "cat-db0f5247affd20ddeb834524",
+    "order": 190,
+    "image": "accessory-008.webp"
+  },
+  {
+    "id": "accessory-022",
+    "style": "ネクタイ",
+    "category": "首飾り・首元",
+    "variant": 1,
+    "prompt": "necktie, necktie tied around a shirt collar, narrow fabric blade hanging down the center of the chest",
+    "image": "accessory-022.webp",
+    "category_id": "cat-db0f5247affd20ddeb834524",
+    "order": 200
+  },
+  {
+    "id": "accessory-007",
+    "style": "手袋",
+    "category": "手袋",
+    "variant": 1,
+    "prompt": "gloves, fitted wrist-length gloves worn on both hands",
+    "category_id": "cat-47d2cb17cc9c779b68887efc",
+    "order": 210,
+    "image": "accessory-007.webp"
+  },
+  {
+    "id": "accessory-023",
+    "style": "指なし手袋",
+    "category": "手袋",
+    "variant": 1,
+    "prompt": "fingerless gloves, fitted gloves on both hands with fingertips exposed",
+    "image": "accessory-023.webp",
+    "category_id": "cat-47d2cb17cc9c779b68887efc",
+    "order": 220
+  },
+  {
+    "id": "accessory-024",
+    "style": "ロンググローブ",
+    "category": "手袋",
+    "variant": 1,
+    "prompt": "elbow gloves, long fitted gloves extending from the hands to the elbows",
+    "image": "accessory-024.webp",
+    "category_id": "cat-47d2cb17cc9c779b68887efc",
+    "order": 230
+  },
+  {
+    "id": "accessory-010",
+    "style": "リュックサック",
+    "category": "バッグ",
+    "variant": 1,
+    "prompt": "backpack, backpack worn on the back, shoulder straps over both shoulders",
+    "category_id": "cat-a0b14782d75fe8f8ca6a561c",
+    "order": 240,
+    "image": "accessory-010.webp"
+  },
+  {
+    "id": "accessory-025",
+    "style": "斜めがけバッグ",
+    "category": "バッグ",
+    "variant": 1,
+    "prompt": "crossbody bag, small shoulder bag resting at one hip, strap worn diagonally across the torso",
+    "image": "accessory-025.webp",
+    "category_id": "cat-a0b14782d75fe8f8ca6a561c",
+    "order": 250
+  },
+  {
+    "id": "accessory-026",
+    "style": "トートバッグ",
+    "category": "バッグ",
+    "variant": 1,
+    "prompt": "tote bag, upright open-top fabric bag with two loop handles, carried in one hand beside the body",
+    "image": "accessory-026.webp",
+    "category_id": "cat-a0b14782d75fe8f8ca6a561c",
+    "order": 260
+  }
+]

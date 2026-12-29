@@ -1,0 +1,32 @@
+# ユーザーデータ・バックアップ
+user_data/
+.migration_backups/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 環境設定・認証情報
+.env
+.env.*
+
+# 一時ファイル・ログ・配布用ZIP
+*.tmp
+*.log
+*.zip
+
+# モデルファイル
+*.safetensors
+*.ckpt
+*.gguf
+
+# エディター設定
+.vscode/
+.idea/
+
+# OSの管理ファイル
+Thumbs.db
+Desktop.ini
+.DS_Store

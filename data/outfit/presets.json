@@ -1,0 +1,382 @@
+[
+  {
+    "id": "outfit-001",
+    "style": "Tシャツ・ジーンズ",
+    "category": "日常・カジュアル",
+    "variant": 1,
+    "prompt": "t-shirt, short sleeves, jeans, straight-leg jeans, casual sneakers",
+    "category_id": "cat-8a64226fdd41eaf970de1caf",
+    "order": 10,
+    "image": "outfit-001.webp"
+  },
+  {
+    "id": "outfit-002",
+    "style": "シャツ・チノパン",
+    "category": "日常・カジュアル",
+    "variant": 1,
+    "prompt": "button-up shirt, long-sleeved collared shirt, full-length button placket with visible buttons from collar to hem, cotton twill chino trousers, casual shoes",
+    "category_id": "cat-8a64226fdd41eaf970de1caf",
+    "order": 20,
+    "image": "outfit-002.webp"
+  },
+  {
+    "id": "outfit-003",
+    "style": "ポロシャツ・ショートパンツ",
+    "category": "日常・カジュアル",
+    "variant": 1,
+    "prompt": "polo shirt, short sleeves, collared shirt with button placket, knee-length shorts, sneakers",
+    "category_id": "cat-8a64226fdd41eaf970de1caf",
+    "order": 30,
+    "image": "outfit-003.webp"
+  },
+  {
+    "id": "outfit-004",
+    "style": "パーカー・ジョガーパンツ",
+    "category": "日常・カジュアル",
+    "variant": 1,
+    "prompt": "hoodie, hood down, long sleeves, jogger pants, elastic cuffs, sneakers",
+    "category_id": "cat-8a64226fdd41eaf970de1caf",
+    "order": 40,
+    "image": "outfit-004.webp"
+  },
+  {
+    "id": "outfit-005",
+    "style": "ニットセーター・長ズボン",
+    "category": "日常・カジュアル",
+    "variant": 1,
+    "prompt": "knit sweater, crew neck, ribbed cuffs, long straight-leg trousers, casual shoes",
+    "category_id": "cat-8a64226fdd41eaf970de1caf",
+    "order": 50,
+    "image": "outfit-005.webp"
+  },
+  {
+    "id": "outfit-006",
+    "style": "カーディガン",
+    "category": "日常・カジュアル",
+    "variant": 1,
+    "prompt": "button-front cardigan, open cardigan over a plain shirt, long trousers, casual shoes",
+    "category_id": "cat-8a64226fdd41eaf970de1caf",
+    "order": 60,
+    "image": "outfit-006.webp"
+  },
+  {
+    "id": "outfit-007",
+    "style": "デニムジャケット",
+    "category": "日常・カジュアル",
+    "variant": 1,
+    "prompt": "denim jacket, open jacket over a plain t-shirt, contrasting long trousers, sneakers",
+    "category_id": "cat-8a64226fdd41eaf970de1caf",
+    "order": 70,
+    "image": "outfit-007.webp"
+  },
+  {
+    "id": "outfit-008",
+    "style": "ライダースジャケット",
+    "category": "日常・カジュアル",
+    "variant": 1,
+    "prompt": "leather biker jacket, asymmetrical zipper, wide lapels, plain shirt underneath, jeans, ankle boots",
+    "category_id": "cat-8a64226fdd41eaf970de1caf",
+    "order": 80,
+    "image": "outfit-008.webp"
+  },
+  {
+    "id": "outfit-009",
+    "style": "ビジネススーツ",
+    "category": "フォーマル・制服",
+    "variant": 1,
+    "prompt": "business suit, tailored single-breasted suit jacket, matching trousers, collared dress shirt, formal shoes",
+    "category_id": "cat-37607fc9b72ef7fa9cc8fc03",
+    "order": 90,
+    "image": "outfit-009.webp"
+  },
+  {
+    "id": "outfit-010",
+    "style": "タキシード",
+    "category": "フォーマル・制服",
+    "variant": 1,
+    "prompt": "tuxedo, satin lapel dinner jacket, dress shirt, bow tie, matching formal trousers, dress shoes",
+    "category_id": "cat-37607fc9b72ef7fa9cc8fc03",
+    "order": 100,
+    "image": "outfit-010.webp"
+  },
+  {
+    "id": "outfit-011",
+    "style": "ワイシャツ・ネクタイ",
+    "category": "フォーマル・制服",
+    "variant": 1,
+    "prompt": "dress shirt, long sleeves, necktie, shirt tucked into tailored trousers, belt, dress shoes",
+    "category_id": "cat-37607fc9b72ef7fa9cc8fc03",
+    "order": 110,
+    "image": "outfit-011.webp"
+  },
+  {
+    "id": "outfit-012",
+    "style": "オフィスブラウス・タイトスカート",
+    "category": "フォーマル・制服",
+    "variant": 1,
+    "prompt": "long-sleeved blouse, tucked-in blouse, knee-length pencil skirt, simple low-heeled shoes",
+    "category_id": "cat-37607fc9b72ef7fa9cc8fc03",
+    "order": 120,
+    "image": "outfit-012.webp"
+  },
+  {
+    "id": "outfit-013",
+    "style": "ブレザー制服",
+    "category": "フォーマル・制服",
+    "variant": 1,
+    "prompt": "school blazer uniform, single-breasted blazer, collared shirt, striped necktie, uniform trousers, loafers",
+    "category_id": "cat-37607fc9b72ef7fa9cc8fc03",
+    "order": 130,
+    "image": "outfit-013.webp"
+  },
+  {
+    "id": "outfit-014",
+    "style": "セーラー服",
+    "category": "フォーマル・制服",
+    "variant": 1,
+    "prompt": "sailor uniform, sailor collar, neckerchief, blouse, pleated knee-length skirt, loafers",
+    "category_id": "cat-37607fc9b72ef7fa9cc8fc03",
+    "order": 140,
+    "image": "outfit-014.webp"
+  },
+  {
+    "id": "outfit-015",
+    "style": "イブニングドレス",
+    "category": "フォーマル・制服",
+    "variant": 1,
+    "prompt": "evening gown, floor-length formal dress, fitted bodice, flowing skirt, elegant fabric, formal shoes",
+    "category_id": "cat-37607fc9b72ef7fa9cc8fc03",
+    "order": 150,
+    "image": "outfit-015.webp"
+  },
+  {
+    "id": "outfit-016",
+    "style": "ベスト・スラックス",
+    "category": "フォーマル・制服",
+    "variant": 1,
+    "prompt": "tailored waistcoat, buttoned vest over a long-sleeved dress shirt, tailored slacks, formal shoes",
+    "category_id": "cat-37607fc9b72ef7fa9cc8fc03",
+    "order": 160,
+    "image": "outfit-016.webp"
+  },
+  {
+    "id": "outfit-017",
+    "style": "サマーワンピース",
+    "category": "ファッション",
+    "variant": 1,
+    "prompt": "sundress, sleeveless dress, lightweight fabric, fitted waist, knee-length flared skirt, flat sandals",
+    "category_id": "cat-4b323ac64f66bca9814577a3",
+    "order": 170,
+    "image": "outfit-017.webp"
+  },
+  {
+    "id": "outfit-019",
+    "style": "ゴシックロリータ",
+    "category": "ファッション",
+    "variant": 1,
+    "prompt": "gothic lolita fashion, lace-trimmed blouse, dark bell-shaped knee-length skirt, layered petticoat, ribbon details, mary janes",
+    "category_id": "cat-4b323ac64f66bca9814577a3",
+    "order": 180,
+    "image": "outfit-019.webp"
+  },
+  {
+    "id": "outfit-020",
+    "style": "オーバーオール",
+    "category": "ファッション",
+    "variant": 1,
+    "prompt": "denim overalls, bib-and-brace overalls, shoulder straps, front bib pocket, t-shirt underneath, sneakers",
+    "category_id": "cat-4b323ac64f66bca9814577a3",
+    "order": 190,
+    "image": "outfit-020.webp"
+  },
+  {
+    "id": "outfit-022",
+    "style": "ブラウス・プリーツスカート",
+    "category": "ファッション",
+    "variant": 1,
+    "prompt": "casual blouse, tucked-in blouse, high-waisted pleated skirt, knee-length skirt, flat shoes",
+    "category_id": "cat-4b323ac64f66bca9814577a3",
+    "order": 200,
+    "image": "outfit-022.webp"
+  },
+  {
+    "id": "outfit-023",
+    "style": "ストリートファッション",
+    "category": "ファッション",
+    "variant": 1,
+    "prompt": "streetwear, oversized graphic t-shirt, loose cargo pants with side pockets, chunky sneakers",
+    "category_id": "cat-4b323ac64f66bca9814577a3",
+    "order": 210,
+    "image": "outfit-023.webp"
+  },
+  {
+    "id": "outfit-024",
+    "style": "タートルネック・ワイドパンツ",
+    "category": "ファッション",
+    "variant": 1,
+    "prompt": "turtleneck sweater, high neck, long sleeves, high-waisted wide-leg trousers, simple shoes",
+    "category_id": "cat-4b323ac64f66bca9814577a3",
+    "order": 220,
+    "image": "outfit-024.webp"
+  },
+  {
+    "id": "outfit-025",
+    "style": "ジャージ",
+    "category": "スポーツ・季節衣装",
+    "variant": 1,
+    "prompt": "tracksuit, zip-up sports jacket, matching track pants, side stripes, athletic sneakers",
+    "category_id": "cat-b408cc4d3a46947b6a8df87b",
+    "order": 230,
+    "image": "outfit-025.webp"
+  },
+  {
+    "id": "outfit-026",
+    "style": "ランニングウェア",
+    "category": "スポーツ・季節衣装",
+    "variant": 1,
+    "prompt": "running shirt, lightweight athletic t-shirt, mid-thigh running shorts, running shoes",
+    "category_id": "cat-b408cc4d3a46947b6a8df87b",
+    "order": 240,
+    "image": "outfit-026.webp"
+  },
+  {
+    "id": "outfit-027",
+    "style": "ワンピース水着",
+    "category": "スポーツ・季節衣装",
+    "variant": 1,
+    "prompt": "one-piece swimsuit, athletic one-piece swimsuit, broad shoulder straps, covered torso, barefoot",
+    "category_id": "cat-b408cc4d3a46947b6a8df87b",
+    "order": 250,
+    "image": "outfit-027.webp"
+  },
+  {
+    "id": "outfit-028",
+    "style": "サーフパンツ",
+    "category": "スポーツ・季節衣装",
+    "variant": 1,
+    "prompt": "board shorts, knee-length swim trunks, drawstring waistband, bare feet",
+    "category_id": "cat-b408cc4d3a46947b6a8df87b",
+    "order": 260,
+    "image": "outfit-028.webp"
+  },
+  {
+    "id": "outfit-029",
+    "style": "スキーウェア",
+    "category": "スポーツ・季節衣装",
+    "variant": 1,
+    "prompt": "insulated ski jacket, high collar, insulated ski pants, padded winter gloves, winter boots",
+    "category_id": "cat-b408cc4d3a46947b6a8df87b",
+    "order": 270,
+    "image": "outfit-029.webp"
+  },
+  {
+    "id": "outfit-030",
+    "style": "レインコート",
+    "category": "スポーツ・季節衣装",
+    "variant": 1,
+    "prompt": "hooded raincoat, waterproof long coat, front fasteners, long trousers, rubber rain boots",
+    "category_id": "cat-b408cc4d3a46947b6a8df87b",
+    "order": 280,
+    "image": "outfit-030.webp"
+  },
+  {
+    "id": "outfit-031",
+    "style": "白衣",
+    "category": "職業衣装",
+    "variant": 1,
+    "prompt": "white lab coat, long coat with lapels and patch pockets, collared shirt underneath, long trousers, closed-toe shoes",
+    "category_id": "cat-e12b0fd9d38555482675d7d5",
+    "order": 290,
+    "image": "outfit-031.webp"
+  },
+  {
+    "id": "outfit-032",
+    "style": "医療用スクラブ",
+    "category": "職業衣装",
+    "variant": 1,
+    "prompt": "medical scrubs, v-neck short-sleeved scrub top, matching scrub pants, practical closed-toe shoes",
+    "category_id": "cat-e12b0fd9d38555482675d7d5",
+    "order": 300,
+    "image": "outfit-032.webp"
+  },
+  {
+    "id": "outfit-033",
+    "style": "コック服",
+    "category": "職業衣装",
+    "variant": 1,
+    "prompt": "chef uniform, double-breasted chef jacket, neckerchief, chef hat, long trousers, kitchen shoes",
+    "category_id": "cat-e12b0fd9d38555482675d7d5",
+    "order": 310,
+    "image": "outfit-033.webp"
+  },
+  {
+    "id": "outfit-034",
+    "style": "作業用つなぎ",
+    "category": "職業衣装",
+    "variant": 1,
+    "prompt": "work coveralls, long-sleeved one-piece boiler suit, single continuous garment from shoulders to ankles, front zipper from collar to waist, matching upper and lower fabric, chest patch pockets, reinforced work boots",
+    "category_id": "cat-e12b0fd9d38555482675d7d5",
+    "order": 320,
+    "image": "outfit-034.webp"
+  },
+  {
+    "id": "outfit-035",
+    "style": "消防士の防火服",
+    "category": "職業衣装",
+    "variant": 1,
+    "prompt": "firefighter protective uniform, turnout coat, matching protective trousers, reflective bands, protective helmet, heavy-duty boots",
+    "category_id": "cat-e12b0fd9d38555482675d7d5",
+    "order": 330,
+    "image": "outfit-035.webp"
+  },
+  {
+    "id": "outfit-036",
+    "style": "メイド服",
+    "category": "職業衣装",
+    "variant": 1,
+    "prompt": "maid uniform, frilled dress, apron, puffed sleeves, lace-trimmed headpiece, knee-length skirt, mary janes",
+    "category_id": "cat-e12b0fd9d38555482675d7d5",
+    "order": 340,
+    "image": "outfit-036.webp"
+  },
+  {
+    "id": "outfit-037",
+    "style": "着物",
+    "category": "伝統衣装",
+    "variant": 1,
+    "prompt": "traditional kimono, long ankle-length kimono, overlapping wrap front, wide obi sash, long sleeves, tabi socks, zori sandals",
+    "category_id": "cat-9552ade79fe32f5f4508cdb6",
+    "order": 350,
+    "image": "outfit-037.webp"
+  },
+  {
+    "id": "outfit-038",
+    "style": "浴衣",
+    "category": "伝統衣装",
+    "variant": 1,
+    "prompt": "yukata, lightweight cotton summer yukata, clearly visible repeating geometric or seasonal fabric pattern, single-layer wrap-front garment, obi sash, ankle-length hem, geta sandals on bare feet",
+    "category_id": "cat-9552ade79fe32f5f4508cdb6",
+    "order": 360,
+    "image": "outfit-038.webp"
+  },
+  {
+    "id": "outfit-039",
+    "style": "袴",
+    "category": "伝統衣装",
+    "variant": 1,
+    "prompt": "hakama, traditional kimono top tucked into high-waisted pleated hakama, long wide pleats, tabi socks, zori sandals",
+    "category_id": "cat-9552ade79fe32f5f4508cdb6",
+    "order": 370,
+    "image": "outfit-039.webp"
+  },
+  {
+    "id": "outfit-040",
+    "style": "漢服",
+    "category": "伝統衣装",
+    "variant": 1,
+    "prompt": "hanfu, traditional Chinese hanfu, cross-collar long-sleeved garment, wide flowing sleeves, fabric waist sash, long flowing lower garment, cloth shoes",
+    "category_id": "cat-9552ade79fe32f5f4508cdb6",
+    "order": 380,
+    "image": "outfit-040.webp"
+  }
+]

@@ -1,0 +1,357 @@
+{
+  "version": 1,
+  "presets": {
+    "accessory-001": [
+      {
+        "id": "frame",
+        "label": "フレーム",
+        "bindings": [
+          {
+            "tag": "simple thin frames",
+            "template": "simple thin {color} eyeglass frames"
+          }
+        ]
+      }
+    ],
+    "accessory-011": [
+      {
+        "id": "frame",
+        "label": "フレーム",
+        "bindings": [
+          {
+            "tag": "thick rectangular full-rim frames",
+            "template": "thick rectangular {color} full-rim eyeglass frames"
+          }
+        ]
+      }
+    ],
+    "accessory-012": [
+      {
+        "id": "frame",
+        "label": "フレーム",
+        "bindings": [
+          {
+            "tag": "thin round metal frames",
+            "template": "thin round {color} metal eyeglass frames"
+          }
+        ]
+      }
+    ],
+    "accessory-002": [
+      {
+        "id": "frame",
+        "label": "フレーム",
+        "bindings": [
+          {
+            "tag": "sunglasses",
+            "template": "{color}-framed sunglasses"
+          }
+        ]
+      },
+      {
+        "id": "lens",
+        "label": "レンズ",
+        "bindings": [
+          {
+            "tag": "dark tinted lenses",
+            "template": "dark {color} tinted lenses"
+          }
+        ]
+      }
+    ],
+    "accessory-013": [
+      {
+        "id": "frame",
+        "label": "フレーム",
+        "bindings": [
+          {
+            "tag": "thin metal frames",
+            "template": "thin {color} metal aviator frames"
+          }
+        ]
+      },
+      {
+        "id": "lens",
+        "label": "レンズ",
+        "bindings": [
+          {
+            "tag": "teardrop-shaped tinted lenses",
+            "template": "teardrop-shaped {color} tinted lenses"
+          }
+        ]
+      }
+    ],
+    "accessory-014": [
+      {
+        "id": "frame",
+        "label": "フレーム",
+        "bindings": [
+          {
+            "tag": "round full-rim frames",
+            "template": "round {color} full-rim sunglasses frames"
+          }
+        ]
+      },
+      {
+        "id": "lens",
+        "label": "レンズ",
+        "bindings": [
+          {
+            "tag": "round tinted lenses",
+            "template": "round {color} tinted lenses"
+          }
+        ]
+      }
+    ],
+    "accessory-003": [
+      {
+        "id": "hat",
+        "label": "キャップ",
+        "bindings": [
+          {
+            "tag": "baseball cap",
+            "template": "{color} baseball cap"
+          }
+        ]
+      }
+    ],
+    "accessory-004": [
+      {
+        "id": "hat",
+        "label": "ベレー帽",
+        "bindings": [
+          {
+            "tag": "beret",
+            "template": "{color} beret"
+          }
+        ]
+      }
+    ],
+    "accessory-005": [
+      {
+        "id": "hat",
+        "label": "麦わら帽子",
+        "bindings": [
+          {
+            "tag": "straw hat",
+            "template": "{color} straw hat"
+          }
+        ]
+      }
+    ],
+    "accessory-015": [
+      {
+        "id": "hat",
+        "label": "ニット帽",
+        "bindings": [
+          {
+            "tag": "beanie",
+            "template": "{color} beanie"
+          }
+        ]
+      }
+    ],
+    "accessory-016": [
+      {
+        "id": "hat",
+        "label": "バケットハット",
+        "bindings": [
+          {
+            "tag": "bucket hat",
+            "template": "{color} bucket hat"
+          }
+        ]
+      }
+    ],
+    "accessory-017": [
+      {
+        "id": "hat",
+        "label": "キャスケット",
+        "bindings": [
+          {
+            "tag": "newsboy cap",
+            "template": "{color} newsboy cap"
+          }
+        ]
+      }
+    ],
+    "accessory-009": [
+      {
+        "id": "earrings",
+        "label": "ドロップイヤリング",
+        "bindings": [
+          {
+            "tag": "matching dangling drop earrings on both ears",
+            "template": "{color} matching dangling drop earrings on both ears"
+          }
+        ]
+      }
+    ],
+    "accessory-018": [
+      {
+        "id": "earrings",
+        "label": "フープイヤリング",
+        "bindings": [
+          {
+            "tag": "hoop earrings",
+            "template": "{color} hoop earrings"
+          }
+        ]
+      }
+    ],
+    "accessory-019": [
+      {
+        "id": "earrings",
+        "label": "スタッドイヤリング",
+        "bindings": [
+          {
+            "tag": "stud earrings",
+            "template": "{color} stud earrings"
+          }
+        ]
+      }
+    ],
+    "accessory-006": [
+      {
+        "id": "neck",
+        "label": "マフラー",
+        "bindings": [
+          {
+            "tag": "knitted scarf wrapped around the neck",
+            "template": "{color} knitted scarf wrapped around the neck"
+          }
+        ]
+      }
+    ],
+    "accessory-020": [
+      {
+        "id": "neck",
+        "label": "シルクスカーフ",
+        "bindings": [
+          {
+            "tag": "silk scarf",
+            "template": "{color} silk scarf"
+          }
+        ]
+      }
+    ],
+    "accessory-021": [
+      {
+        "id": "neck",
+        "label": "チョーカー",
+        "bindings": [
+          {
+            "tag": "choker",
+            "template": "{color} choker"
+          }
+        ]
+      }
+    ],
+    "accessory-008": [
+      {
+        "id": "chain",
+        "label": "チェーン",
+        "bindings": [
+          {
+            "tag": "thin chain necklace",
+            "template": "thin {color} chain necklace"
+          }
+        ]
+      },
+      {
+        "id": "pendant",
+        "label": "ペンダント",
+        "bindings": [
+          {
+            "tag": "small pendant resting against the upper chest",
+            "template": "{color} small pendant resting against the upper chest"
+          }
+        ]
+      }
+    ],
+    "accessory-022": [
+      {
+        "id": "neck",
+        "label": "ネクタイ",
+        "bindings": [
+          {
+            "tag": "necktie",
+            "template": "{color} necktie"
+          }
+        ]
+      }
+    ],
+    "accessory-007": [
+      {
+        "id": "gloves",
+        "label": "手袋",
+        "bindings": [
+          {
+            "tag": "gloves",
+            "template": "{color} gloves"
+          }
+        ]
+      }
+    ],
+    "accessory-023": [
+      {
+        "id": "gloves",
+        "label": "指なし手袋",
+        "bindings": [
+          {
+            "tag": "fingerless gloves",
+            "template": "{color} fingerless gloves"
+          }
+        ]
+      }
+    ],
+    "accessory-024": [
+      {
+        "id": "gloves",
+        "label": "ロンググローブ",
+        "bindings": [
+          {
+            "tag": "elbow gloves",
+            "template": "{color} elbow gloves"
+          }
+        ]
+      }
+    ],
+    "accessory-010": [
+      {
+        "id": "bag",
+        "label": "リュックサック",
+        "bindings": [
+          {
+            "tag": "backpack",
+            "template": "{color} backpack"
+          }
+        ]
+      }
+    ],
+    "accessory-025": [
+      {
+        "id": "bag",
+        "label": "斜めがけバッグ",
+        "bindings": [
+          {
+            "tag": "crossbody bag",
+            "template": "{color} crossbody bag"
+          }
+        ]
+      }
+    ],
+    "accessory-026": [
+      {
+        "id": "bag",
+        "label": "トートバッグ",
+        "bindings": [
+          {
+            "tag": "tote bag",
+            "template": "{color} tote bag"
+          }
+        ]
+      }
+    ]
+  }
+}

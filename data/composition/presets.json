@@ -1,0 +1,42 @@
+[
+  {
+    "id": "composition-001",
+    "style": "中央配置",
+    "category": "画面構成",
+    "variant": 1,
+    "prompt": "centered composition",
+    "category_id": "cat-68024c1c0da54a3d065694c0",
+    "order": 10,
+    "image": "composition-001.webp"
+  },
+  {
+    "id": "composition-002",
+    "style": "左右対称構図",
+    "category": "画面構成",
+    "variant": 1,
+    "prompt": "symmetrical composition",
+    "category_id": "cat-68024c1c0da54a3d065694c0",
+    "order": 20,
+    "image": "composition-002.webp"
+  },
+  {
+    "id": "composition-003",
+    "style": "余白を生かした構図",
+    "category": "画面構成",
+    "variant": 1,
+    "prompt": "negative space, off-center composition",
+    "category_id": "cat-68024c1c0da54a3d065694c0",
+    "order": 30,
+    "image": "composition-003.webp"
+  },
+  {
+    "id": "composition-004",
+    "style": "額縁構図",
+    "category": "画面構成",
+    "variant": 1,
+    "prompt": "frame within a frame, foreground framing",
+    "category_id": "cat-68024c1c0da54a3d065694c0",
+    "order": 40,
+    "image": "composition-004.webp"
+  }
+]

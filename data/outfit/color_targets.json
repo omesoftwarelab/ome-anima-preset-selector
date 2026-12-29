@@ -1,0 +1,1371 @@
+{
+  "version": 1,
+  "presets": {
+    "outfit-001": [
+      {
+        "id": "top",
+        "label": "Tシャツ",
+        "bindings": [
+          {
+            "tag": "t-shirt",
+            "template": "{color} t-shirt"
+          }
+        ]
+      },
+      {
+        "id": "pants",
+        "label": "ジーンズ",
+        "bindings": [
+          {
+            "tag": "straight-leg jeans",
+            "template": "{color} straight-leg jeans"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "スニーカー",
+        "bindings": [
+          {
+            "tag": "casual sneakers",
+            "template": "{color} casual sneakers"
+          }
+        ]
+      }
+    ],
+    "outfit-002": [
+      {
+        "id": "top",
+        "label": "シャツ",
+        "bindings": [
+          {
+            "tag": "long-sleeved collared shirt",
+            "template": "{color} long-sleeved collared shirt"
+          }
+        ]
+      },
+      {
+        "id": "pants",
+        "label": "チノパン",
+        "bindings": [
+          {
+            "tag": "cotton twill chino trousers",
+            "template": "{color} cotton twill chino trousers"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "靴",
+        "bindings": [
+          {
+            "tag": "casual shoes",
+            "template": "{color} casual shoes"
+          }
+        ]
+      }
+    ],
+    "outfit-003": [
+      {
+        "id": "top",
+        "label": "ポロシャツ",
+        "bindings": [
+          {
+            "tag": "polo shirt",
+            "template": "{color} polo shirt"
+          }
+        ]
+      },
+      {
+        "id": "pants",
+        "label": "ショートパンツ",
+        "bindings": [
+          {
+            "tag": "knee-length shorts",
+            "template": "{color} knee-length shorts"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "スニーカー",
+        "bindings": [
+          {
+            "tag": "sneakers",
+            "template": "{color} sneakers"
+          }
+        ]
+      }
+    ],
+    "outfit-004": [
+      {
+        "id": "top",
+        "label": "パーカー",
+        "bindings": [
+          {
+            "tag": "hoodie",
+            "template": "{color} hoodie"
+          }
+        ]
+      },
+      {
+        "id": "pants",
+        "label": "ジョガーパンツ",
+        "bindings": [
+          {
+            "tag": "jogger pants",
+            "template": "{color} jogger pants"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "スニーカー",
+        "bindings": [
+          {
+            "tag": "sneakers",
+            "template": "{color} sneakers"
+          }
+        ]
+      }
+    ],
+    "outfit-005": [
+      {
+        "id": "top",
+        "label": "ニットセーター",
+        "bindings": [
+          {
+            "tag": "knit sweater",
+            "template": "{color} knit sweater"
+          }
+        ]
+      },
+      {
+        "id": "pants",
+        "label": "ズボン",
+        "bindings": [
+          {
+            "tag": "long straight-leg trousers",
+            "template": "{color} long straight-leg trousers"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "靴",
+        "bindings": [
+          {
+            "tag": "casual shoes",
+            "template": "{color} casual shoes"
+          }
+        ]
+      }
+    ],
+    "outfit-006": [
+      {
+        "id": "jacket",
+        "label": "カーディガン",
+        "bindings": [
+          {
+            "tag": "button-front cardigan",
+            "template": "{color} button-front cardigan"
+          }
+        ]
+      },
+      {
+        "id": "top",
+        "label": "シャツ",
+        "bindings": [
+          {
+            "tag": "open cardigan over a plain shirt",
+            "template": "open cardigan over a plain {color} shirt"
+          }
+        ]
+      },
+      {
+        "id": "pants",
+        "label": "ズボン",
+        "bindings": [
+          {
+            "tag": "long trousers",
+            "template": "{color} long trousers"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "靴",
+        "bindings": [
+          {
+            "tag": "casual shoes",
+            "template": "{color} casual shoes"
+          }
+        ]
+      }
+    ],
+    "outfit-007": [
+      {
+        "id": "jacket",
+        "label": "デニムジャケット",
+        "bindings": [
+          {
+            "tag": "denim jacket",
+            "template": "{color} denim jacket"
+          }
+        ]
+      },
+      {
+        "id": "top",
+        "label": "Tシャツ",
+        "bindings": [
+          {
+            "tag": "open jacket over a plain t-shirt",
+            "template": "open jacket over a plain {color} t-shirt"
+          }
+        ]
+      },
+      {
+        "id": "pants",
+        "label": "ズボン",
+        "bindings": [
+          {
+            "tag": "contrasting long trousers",
+            "template": "{color} long trousers"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "スニーカー",
+        "bindings": [
+          {
+            "tag": "sneakers",
+            "template": "{color} sneakers"
+          }
+        ]
+      }
+    ],
+    "outfit-008": [
+      {
+        "id": "jacket",
+        "label": "ライダースジャケット",
+        "bindings": [
+          {
+            "tag": "leather biker jacket",
+            "template": "{color} leather biker jacket"
+          }
+        ]
+      },
+      {
+        "id": "top",
+        "label": "シャツ",
+        "bindings": [
+          {
+            "tag": "plain shirt underneath",
+            "template": "{color} plain shirt underneath"
+          }
+        ]
+      },
+      {
+        "id": "pants",
+        "label": "ジーンズ",
+        "bindings": [
+          {
+            "tag": "jeans",
+            "template": "{color} jeans"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "ブーツ",
+        "bindings": [
+          {
+            "tag": "ankle boots",
+            "template": "{color} ankle boots"
+          }
+        ]
+      }
+    ],
+    "outfit-009": [
+      {
+        "id": "jacket",
+        "label": "スーツジャケット",
+        "bindings": [
+          {
+            "tag": "tailored single-breasted suit jacket",
+            "template": "{color} tailored single-breasted suit jacket"
+          }
+        ]
+      },
+      {
+        "id": "top",
+        "label": "ワイシャツ",
+        "bindings": [
+          {
+            "tag": "collared dress shirt",
+            "template": "{color} collared dress shirt"
+          }
+        ]
+      },
+      {
+        "id": "pants",
+        "label": "ズボン",
+        "bindings": [
+          {
+            "tag": "matching trousers",
+            "template": "{color} trousers"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "靴",
+        "bindings": [
+          {
+            "tag": "formal shoes",
+            "template": "{color} formal shoes"
+          }
+        ]
+      }
+    ],
+    "outfit-010": [
+      {
+        "id": "jacket",
+        "label": "タキシードジャケット",
+        "bindings": [
+          {
+            "tag": "satin lapel dinner jacket",
+            "template": "{color} satin lapel dinner jacket"
+          }
+        ]
+      },
+      {
+        "id": "top",
+        "label": "ワイシャツ",
+        "bindings": [
+          {
+            "tag": "dress shirt",
+            "template": "{color} dress shirt"
+          }
+        ]
+      },
+      {
+        "id": "neck",
+        "label": "蝶ネクタイ",
+        "bindings": [
+          {
+            "tag": "bow tie",
+            "template": "{color} bow tie"
+          }
+        ]
+      },
+      {
+        "id": "pants",
+        "label": "ズボン",
+        "bindings": [
+          {
+            "tag": "matching formal trousers",
+            "template": "{color} formal trousers"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "靴",
+        "bindings": [
+          {
+            "tag": "dress shoes",
+            "template": "{color} dress shoes"
+          }
+        ]
+      }
+    ],
+    "outfit-011": [
+      {
+        "id": "top",
+        "label": "ワイシャツ",
+        "bindings": [
+          {
+            "tag": "dress shirt",
+            "template": "{color} dress shirt"
+          }
+        ]
+      },
+      {
+        "id": "neck",
+        "label": "ネクタイ",
+        "bindings": [
+          {
+            "tag": "necktie",
+            "template": "{color} necktie"
+          }
+        ]
+      },
+      {
+        "id": "pants",
+        "label": "ズボン",
+        "bindings": [
+          {
+            "tag": "shirt tucked into tailored trousers",
+            "template": "shirt tucked into {color} tailored trousers"
+          }
+        ]
+      },
+      {
+        "id": "belt",
+        "label": "ベルト",
+        "bindings": [
+          {
+            "tag": "belt",
+            "template": "{color} belt"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "靴",
+        "bindings": [
+          {
+            "tag": "dress shoes",
+            "template": "{color} dress shoes"
+          }
+        ]
+      }
+    ],
+    "outfit-012": [
+      {
+        "id": "top",
+        "label": "ブラウス",
+        "bindings": [
+          {
+            "tag": "long-sleeved blouse",
+            "template": "{color} long-sleeved blouse"
+          }
+        ]
+      },
+      {
+        "id": "skirt",
+        "label": "スカート",
+        "bindings": [
+          {
+            "tag": "knee-length pencil skirt",
+            "template": "{color} knee-length pencil skirt"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "靴",
+        "bindings": [
+          {
+            "tag": "simple low-heeled shoes",
+            "template": "{color} simple low-heeled shoes"
+          }
+        ]
+      }
+    ],
+    "outfit-013": [
+      {
+        "id": "jacket",
+        "label": "ブレザー",
+        "bindings": [
+          {
+            "tag": "single-breasted blazer",
+            "template": "{color} single-breasted blazer"
+          }
+        ]
+      },
+      {
+        "id": "top",
+        "label": "シャツ",
+        "bindings": [
+          {
+            "tag": "collared shirt",
+            "template": "{color} collared shirt"
+          }
+        ]
+      },
+      {
+        "id": "neck",
+        "label": "ネクタイ",
+        "bindings": [
+          {
+            "tag": "striped necktie",
+            "template": "{color} striped necktie"
+          }
+        ]
+      },
+      {
+        "id": "pants",
+        "label": "ズボン",
+        "bindings": [
+          {
+            "tag": "uniform trousers",
+            "template": "{color} uniform trousers"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "ローファー",
+        "bindings": [
+          {
+            "tag": "loafers",
+            "template": "{color} loafers"
+          }
+        ]
+      }
+    ],
+    "outfit-014": [
+      {
+        "id": "top",
+        "label": "セーラーブラウス",
+        "bindings": [
+          {
+            "tag": "blouse",
+            "template": "{color} blouse"
+          }
+        ]
+      },
+      {
+        "id": "neck",
+        "label": "ネッカチーフ",
+        "bindings": [
+          {
+            "tag": "neckerchief",
+            "template": "{color} neckerchief"
+          }
+        ]
+      },
+      {
+        "id": "skirt",
+        "label": "スカート",
+        "bindings": [
+          {
+            "tag": "pleated knee-length skirt",
+            "template": "{color} pleated knee-length skirt"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "ローファー",
+        "bindings": [
+          {
+            "tag": "loafers",
+            "template": "{color} loafers"
+          }
+        ]
+      }
+    ],
+    "outfit-015": [
+      {
+        "id": "dress",
+        "label": "イブニングドレス",
+        "bindings": [
+          {
+            "tag": "evening gown",
+            "template": "{color} evening gown"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "靴",
+        "bindings": [
+          {
+            "tag": "formal shoes",
+            "template": "{color} formal shoes"
+          }
+        ]
+      }
+    ],
+    "outfit-016": [
+      {
+        "id": "jacket",
+        "label": "ベスト",
+        "bindings": [
+          {
+            "tag": "tailored waistcoat",
+            "template": "{color} tailored waistcoat"
+          }
+        ]
+      },
+      {
+        "id": "top",
+        "label": "ワイシャツ",
+        "bindings": [
+          {
+            "tag": "buttoned vest over a long-sleeved dress shirt",
+            "template": "buttoned vest over a long-sleeved {color} dress shirt"
+          }
+        ]
+      },
+      {
+        "id": "pants",
+        "label": "スラックス",
+        "bindings": [
+          {
+            "tag": "tailored slacks",
+            "template": "{color} tailored slacks"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "靴",
+        "bindings": [
+          {
+            "tag": "formal shoes",
+            "template": "{color} formal shoes"
+          }
+        ]
+      }
+    ],
+    "outfit-017": [
+      {
+        "id": "dress",
+        "label": "ワンピース",
+        "bindings": [
+          {
+            "tag": "sundress",
+            "template": "{color} sundress"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "サンダル",
+        "bindings": [
+          {
+            "tag": "flat sandals",
+            "template": "{color} flat sandals"
+          }
+        ]
+      }
+    ],
+    "outfit-019": [
+      {
+        "id": "top",
+        "label": "ブラウス",
+        "bindings": [
+          {
+            "tag": "lace-trimmed blouse",
+            "template": "{color} lace-trimmed blouse"
+          }
+        ]
+      },
+      {
+        "id": "skirt",
+        "label": "スカート",
+        "bindings": [
+          {
+            "tag": "dark bell-shaped knee-length skirt",
+            "template": "{color} bell-shaped knee-length skirt"
+          }
+        ]
+      },
+      {
+        "id": "petticoat",
+        "label": "ペチコート",
+        "bindings": [
+          {
+            "tag": "layered petticoat",
+            "template": "{color} layered petticoat"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "メリージェーン",
+        "bindings": [
+          {
+            "tag": "mary janes",
+            "template": "{color} mary janes"
+          }
+        ]
+      }
+    ],
+    "outfit-020": [
+      {
+        "id": "dress",
+        "label": "オーバーオール",
+        "bindings": [
+          {
+            "tag": "denim overalls",
+            "template": "{color} denim overalls"
+          }
+        ]
+      },
+      {
+        "id": "top",
+        "label": "Tシャツ",
+        "bindings": [
+          {
+            "tag": "t-shirt underneath",
+            "template": "{color} t-shirt underneath"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "スニーカー",
+        "bindings": [
+          {
+            "tag": "sneakers",
+            "template": "{color} sneakers"
+          }
+        ]
+      }
+    ],
+    "outfit-022": [
+      {
+        "id": "top",
+        "label": "ブラウス",
+        "bindings": [
+          {
+            "tag": "casual blouse",
+            "template": "{color} casual blouse"
+          }
+        ]
+      },
+      {
+        "id": "skirt",
+        "label": "スカート",
+        "bindings": [
+          {
+            "tag": "high-waisted pleated skirt",
+            "template": "{color} high-waisted pleated skirt"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "靴",
+        "bindings": [
+          {
+            "tag": "flat shoes",
+            "template": "{color} flat shoes"
+          }
+        ]
+      }
+    ],
+    "outfit-023": [
+      {
+        "id": "top",
+        "label": "Tシャツ",
+        "bindings": [
+          {
+            "tag": "oversized graphic t-shirt",
+            "template": "oversized {color} graphic t-shirt"
+          }
+        ]
+      },
+      {
+        "id": "pants",
+        "label": "カーゴパンツ",
+        "bindings": [
+          {
+            "tag": "loose cargo pants with side pockets",
+            "template": "loose {color} cargo pants with side pockets"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "スニーカー",
+        "bindings": [
+          {
+            "tag": "chunky sneakers",
+            "template": "chunky {color} sneakers"
+          }
+        ]
+      }
+    ],
+    "outfit-024": [
+      {
+        "id": "top",
+        "label": "タートルネック",
+        "bindings": [
+          {
+            "tag": "turtleneck sweater",
+            "template": "{color} turtleneck sweater"
+          }
+        ]
+      },
+      {
+        "id": "pants",
+        "label": "ワイドパンツ",
+        "bindings": [
+          {
+            "tag": "high-waisted wide-leg trousers",
+            "template": "{color} high-waisted wide-leg trousers"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "靴",
+        "bindings": [
+          {
+            "tag": "simple shoes",
+            "template": "{color} simple shoes"
+          }
+        ]
+      }
+    ],
+    "outfit-025": [
+      {
+        "id": "jacket",
+        "label": "ジャージ上",
+        "bindings": [
+          {
+            "tag": "zip-up sports jacket",
+            "template": "{color} zip-up sports jacket"
+          }
+        ]
+      },
+      {
+        "id": "pants",
+        "label": "ジャージ下",
+        "bindings": [
+          {
+            "tag": "matching track pants",
+            "template": "{color} track pants"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "スニーカー",
+        "bindings": [
+          {
+            "tag": "athletic sneakers",
+            "template": "{color} athletic sneakers"
+          }
+        ]
+      }
+    ],
+    "outfit-026": [
+      {
+        "id": "top",
+        "label": "ランニングシャツ",
+        "bindings": [
+          {
+            "tag": "lightweight athletic t-shirt",
+            "template": "{color} lightweight athletic t-shirt"
+          }
+        ]
+      },
+      {
+        "id": "pants",
+        "label": "ランニングパンツ",
+        "bindings": [
+          {
+            "tag": "mid-thigh running shorts",
+            "template": "{color} mid-thigh running shorts"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "ランニングシューズ",
+        "bindings": [
+          {
+            "tag": "running shoes",
+            "template": "{color} running shoes"
+          }
+        ]
+      }
+    ],
+    "outfit-027": [
+      {
+        "id": "dress",
+        "label": "水着",
+        "bindings": [
+          {
+            "tag": "one-piece swimsuit",
+            "template": "{color} one-piece swimsuit"
+          }
+        ]
+      }
+    ],
+    "outfit-028": [
+      {
+        "id": "pants",
+        "label": "サーフパンツ",
+        "bindings": [
+          {
+            "tag": "board shorts",
+            "template": "{color} board shorts"
+          }
+        ]
+      }
+    ],
+    "outfit-029": [
+      {
+        "id": "jacket",
+        "label": "スキージャケット",
+        "bindings": [
+          {
+            "tag": "insulated ski jacket",
+            "template": "{color} insulated ski jacket"
+          }
+        ]
+      },
+      {
+        "id": "pants",
+        "label": "スキーパンツ",
+        "bindings": [
+          {
+            "tag": "insulated ski pants",
+            "template": "{color} insulated ski pants"
+          }
+        ]
+      },
+      {
+        "id": "gloves",
+        "label": "手袋",
+        "bindings": [
+          {
+            "tag": "padded winter gloves",
+            "template": "{color} padded winter gloves"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "ブーツ",
+        "bindings": [
+          {
+            "tag": "winter boots",
+            "template": "{color} winter boots"
+          }
+        ]
+      }
+    ],
+    "outfit-030": [
+      {
+        "id": "jacket",
+        "label": "レインコート",
+        "bindings": [
+          {
+            "tag": "hooded raincoat",
+            "template": "{color} hooded raincoat"
+          }
+        ]
+      },
+      {
+        "id": "pants",
+        "label": "ズボン",
+        "bindings": [
+          {
+            "tag": "long trousers",
+            "template": "{color} long trousers"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "長靴",
+        "bindings": [
+          {
+            "tag": "rubber rain boots",
+            "template": "{color} rubber rain boots"
+          }
+        ]
+      }
+    ],
+    "outfit-031": [
+      {
+        "id": "jacket",
+        "label": "白衣",
+        "bindings": [
+          {
+            "tag": "white lab coat",
+            "template": "{color} lab coat"
+          }
+        ]
+      },
+      {
+        "id": "top",
+        "label": "シャツ",
+        "bindings": [
+          {
+            "tag": "collared shirt underneath",
+            "template": "{color} collared shirt underneath"
+          }
+        ]
+      },
+      {
+        "id": "pants",
+        "label": "ズボン",
+        "bindings": [
+          {
+            "tag": "long trousers",
+            "template": "{color} long trousers"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "靴",
+        "bindings": [
+          {
+            "tag": "closed-toe shoes",
+            "template": "{color} closed-toe shoes"
+          }
+        ]
+      }
+    ],
+    "outfit-032": [
+      {
+        "id": "top",
+        "label": "スクラブ上",
+        "bindings": [
+          {
+            "tag": "v-neck short-sleeved scrub top",
+            "template": "{color} v-neck short-sleeved scrub top"
+          }
+        ]
+      },
+      {
+        "id": "pants",
+        "label": "スクラブ下",
+        "bindings": [
+          {
+            "tag": "matching scrub pants",
+            "template": "{color} scrub pants"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "靴",
+        "bindings": [
+          {
+            "tag": "practical closed-toe shoes",
+            "template": "{color} practical closed-toe shoes"
+          }
+        ]
+      }
+    ],
+    "outfit-033": [
+      {
+        "id": "jacket",
+        "label": "コック服",
+        "bindings": [
+          {
+            "tag": "double-breasted chef jacket",
+            "template": "{color} double-breasted chef jacket"
+          }
+        ]
+      },
+      {
+        "id": "neck",
+        "label": "ネッカチーフ",
+        "bindings": [
+          {
+            "tag": "neckerchief",
+            "template": "{color} neckerchief"
+          }
+        ]
+      },
+      {
+        "id": "hat",
+        "label": "コック帽",
+        "bindings": [
+          {
+            "tag": "chef hat",
+            "template": "{color} chef hat"
+          }
+        ]
+      },
+      {
+        "id": "pants",
+        "label": "ズボン",
+        "bindings": [
+          {
+            "tag": "long trousers",
+            "template": "{color} long trousers"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "靴",
+        "bindings": [
+          {
+            "tag": "kitchen shoes",
+            "template": "{color} kitchen shoes"
+          }
+        ]
+      }
+    ],
+    "outfit-034": [
+      {
+        "id": "dress",
+        "label": "作業用つなぎ",
+        "bindings": [
+          {
+            "tag": "work coveralls",
+            "template": "{color} work coveralls"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "安全靴",
+        "bindings": [
+          {
+            "tag": "reinforced work boots",
+            "template": "{color} reinforced work boots"
+          }
+        ]
+      }
+    ],
+    "outfit-035": [
+      {
+        "id": "jacket",
+        "label": "防火服上",
+        "bindings": [
+          {
+            "tag": "turnout coat",
+            "template": "{color} turnout coat"
+          }
+        ]
+      },
+      {
+        "id": "pants",
+        "label": "防火服下",
+        "bindings": [
+          {
+            "tag": "matching protective trousers",
+            "template": "{color} protective trousers"
+          }
+        ]
+      },
+      {
+        "id": "hat",
+        "label": "ヘルメット",
+        "bindings": [
+          {
+            "tag": "protective helmet",
+            "template": "{color} protective helmet"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "ブーツ",
+        "bindings": [
+          {
+            "tag": "heavy-duty boots",
+            "template": "{color} heavy-duty boots"
+          }
+        ]
+      }
+    ],
+    "outfit-036": [
+      {
+        "id": "dress",
+        "label": "メイド服",
+        "bindings": [
+          {
+            "tag": "frilled dress",
+            "template": "{color} frilled dress"
+          }
+        ]
+      },
+      {
+        "id": "apron",
+        "label": "エプロン",
+        "bindings": [
+          {
+            "tag": "apron",
+            "template": "{color} apron"
+          }
+        ]
+      },
+      {
+        "id": "hat",
+        "label": "ヘッドピース",
+        "bindings": [
+          {
+            "tag": "lace-trimmed headpiece",
+            "template": "{color} lace-trimmed headpiece"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "メリージェーン",
+        "bindings": [
+          {
+            "tag": "mary janes",
+            "template": "{color} mary janes"
+          }
+        ]
+      }
+    ],
+    "outfit-037": [
+      {
+        "id": "dress",
+        "label": "着物",
+        "bindings": [
+          {
+            "tag": "traditional kimono",
+            "template": "{color} traditional kimono"
+          }
+        ]
+      },
+      {
+        "id": "obi",
+        "label": "帯",
+        "bindings": [
+          {
+            "tag": "wide obi sash",
+            "template": "{color} wide obi sash"
+          }
+        ]
+      },
+      {
+        "id": "socks",
+        "label": "足袋",
+        "bindings": [
+          {
+            "tag": "tabi socks",
+            "template": "{color} tabi socks"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "草履",
+        "bindings": [
+          {
+            "tag": "zori sandals",
+            "template": "{color} zori sandals"
+          }
+        ]
+      }
+    ],
+    "outfit-038": [
+      {
+        "id": "dress",
+        "label": "浴衣",
+        "bindings": [
+          {
+            "tag": "yukata",
+            "template": "{color} yukata"
+          }
+        ]
+      },
+      {
+        "id": "obi",
+        "label": "帯",
+        "bindings": [
+          {
+            "tag": "obi sash",
+            "template": "{color} obi sash"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "下駄",
+        "bindings": [
+          {
+            "tag": "geta sandals on bare feet",
+            "template": "{color} geta sandals on bare feet"
+          }
+        ]
+      }
+    ],
+    "outfit-039": [
+      {
+        "id": "top",
+        "label": "着物上",
+        "bindings": [
+          {
+            "tag": "traditional kimono top tucked into high-waisted pleated hakama",
+            "template": "traditional {color} kimono top tucked into high-waisted pleated hakama"
+          }
+        ]
+      },
+      {
+        "id": "pants",
+        "label": "袴",
+        "bindings": [
+          {
+            "tag": "hakama",
+            "template": "{color} hakama"
+          }
+        ]
+      },
+      {
+        "id": "socks",
+        "label": "足袋",
+        "bindings": [
+          {
+            "tag": "tabi socks",
+            "template": "{color} tabi socks"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "草履",
+        "bindings": [
+          {
+            "tag": "zori sandals",
+            "template": "{color} zori sandals"
+          }
+        ]
+      }
+    ],
+    "outfit-040": [
+      {
+        "id": "top",
+        "label": "上衣",
+        "bindings": [
+          {
+            "tag": "cross-collar long-sleeved garment",
+            "template": "{color} cross-collar long-sleeved garment"
+          }
+        ]
+      },
+      {
+        "id": "sash",
+        "label": "腰帯",
+        "bindings": [
+          {
+            "tag": "fabric waist sash",
+            "template": "{color} fabric waist sash"
+          }
+        ]
+      },
+      {
+        "id": "skirt",
+        "label": "下衣",
+        "bindings": [
+          {
+            "tag": "long flowing lower garment",
+            "template": "{color} long flowing lower garment"
+          }
+        ]
+      },
+      {
+        "id": "shoes",
+        "label": "靴",
+        "bindings": [
+          {
+            "tag": "cloth shoes",
+            "template": "{color} cloth shoes"
+          }
+        ]
+      }
+    ]
+  }
+}

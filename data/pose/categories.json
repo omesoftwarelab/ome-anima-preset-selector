@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "categories": [
+    {
+      "id": "cat-6518f6fc8c218014eb6e5407",
+      "name": "立ち姿",
+      "order": 10
+    },
+    {
+      "id": "cat-c75bb81009ecbd1ae5fef811",
+      "name": "座り姿",
+      "order": 20
+    },
+    {
+      "id": "cat-8018eaed03bd3e0d63ec524b",
+      "name": "移動・運動",
+      "order": 30
+    },
+    {
+      "id": "cat-4f73b7d452caefffe9f483f2",
+      "name": "手・腕の動作",
+      "order": 40
+    },
+    {
+      "id": "cat-3c28e960f4d876bb13dadded",
+      "name": "その他の姿勢",
+      "order": 50
+    },
+    {
+      "id": "cat-f4664aff6e90f4f81ed6d17a",
+      "name": "演出的なポーズ",
+      "order": 60
+    }
+  ]
+}

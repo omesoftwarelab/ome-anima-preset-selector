@@ -1,0 +1,242 @@
+[
+  {
+    "id": "lighting-001",
+    "style": "順光",
+    "category": "光の方向",
+    "variant": 1,
+    "prompt": "front lighting, frontal illumination, light source directly in front of the subject at eye level, symmetrical illumination across both cheeks, evenly illuminated eyes and face, shadows cast directly behind the subject",
+    "category_id": "cat-6360562b52eacc88e5114fe8",
+    "order": 10,
+    "image": "lighting-001.webp"
+  },
+  {
+    "id": "lighting-002",
+    "style": "逆光",
+    "category": "光の方向",
+    "variant": 1,
+    "prompt": "backlighting, strong light coming from behind the subject, bright background, face and front of body in shadow with facial details still visible, illuminated hair edges",
+    "category_id": "cat-6360562b52eacc88e5114fe8",
+    "order": 20,
+    "image": "lighting-002.webp"
+  },
+  {
+    "id": "lighting-003",
+    "style": "側光",
+    "category": "光の方向",
+    "variant": 1,
+    "prompt": "side lighting, strong directional light from one side, one half of the face illuminated and the opposite half in shadow, clear light-dark separation",
+    "category_id": "cat-6360562b52eacc88e5114fe8",
+    "order": 30,
+    "image": "lighting-003.webp"
+  },
+  {
+    "id": "lighting-004",
+    "style": "トップライト",
+    "category": "光の方向",
+    "variant": 1,
+    "prompt": "top lighting, overhead directional illumination, light falling straight down from above, bright upper surfaces of hair and shoulders, downward-cast facial shadows, shadow beneath the nose and chin",
+    "category_id": "cat-6360562b52eacc88e5114fe8",
+    "order": 40,
+    "image": "lighting-004.webp"
+  },
+  {
+    "id": "lighting-006",
+    "style": "リムライト",
+    "category": "光の方向",
+    "variant": 1,
+    "prompt": "rim lighting, narrow bright outline along the edges of the hair and shoulders, edge highlights, softly illuminated face, distinct separation from the background",
+    "category_id": "cat-6360562b52eacc88e5114fe8",
+    "order": 50,
+    "image": "lighting-006.webp"
+  },
+  {
+    "id": "lighting-008",
+    "style": "硬い光",
+    "category": "光の質",
+    "variant": 1,
+    "prompt": "hard lighting, small intense directional light source, sharp-edged cast shadows, crisp shadow boundaries, strong contrast",
+    "category_id": "cat-462d9b3f6f20ee5a4f9236b2",
+    "order": 60,
+    "image": "lighting-008.webp"
+  },
+  {
+    "id": "lighting-011",
+    "style": "ローキー",
+    "category": "光の質",
+    "variant": 1,
+    "prompt": "low-key lighting, predominantly dark tones, deep surrounding shadows, selective illumination of the face, restrained highlights, high contrast",
+    "category_id": "cat-462d9b3f6f20ee5a4f9236b2",
+    "order": 70,
+    "image": "lighting-011.webp"
+  },
+  {
+    "id": "lighting-012",
+    "style": "日中の太陽光",
+    "category": "自然光",
+    "variant": 1,
+    "prompt": "direct sunlight, midday sun, bright neutral daylight, distinct sunlit surfaces, crisp short shadows",
+    "category_id": "cat-fb90c6b8e8231479caf00855",
+    "order": 80,
+    "image": "lighting-012.webp"
+  },
+  {
+    "id": "lighting-013",
+    "style": "曇天光",
+    "category": "自然光",
+    "variant": 1,
+    "prompt": "overcast lighting, completely overcast sky, continuous gray cloud cover, uniform diffuse gray daylight, flat even illumination on face and surroundings, faint soft shadows",
+    "category_id": "cat-fb90c6b8e8231479caf00855",
+    "order": 90,
+    "image": "lighting-013.webp"
+  },
+  {
+    "id": "lighting-014",
+    "style": "木漏れ日",
+    "category": "自然光",
+    "variant": 1,
+    "prompt": "dappled sunlight, sunlight filtered through overhead leaves, irregular leaf-shaped patches of sunlight and shadow across the subject and surroundings",
+    "category_id": "cat-fb90c6b8e8231479caf00855",
+    "order": 100,
+    "image": "lighting-014.webp"
+  },
+  {
+    "id": "lighting-015",
+    "style": "夕日の光",
+    "category": "自然光",
+    "variant": 1,
+    "prompt": "sunset lighting, golden hour, low-angle warm golden-orange sunlight, long soft-edged shadows, warm highlights",
+    "category_id": "cat-fb90c6b8e8231479caf00855",
+    "order": 110,
+    "image": "lighting-015.webp"
+  },
+  {
+    "id": "lighting-016",
+    "style": "月明かり",
+    "category": "自然光",
+    "variant": 1,
+    "prompt": "moonlight, night, pale silvery blue moonlight, dim natural illumination, cool highlights, deep night shadows",
+    "category_id": "cat-fb90c6b8e8231479caf00855",
+    "order": 120,
+    "image": "lighting-016.webp"
+  },
+  {
+    "id": "lighting-017",
+    "style": "室内照明",
+    "category": "人工光",
+    "variant": 1,
+    "prompt": "indoor artificial lighting, neutral white ceiling light, ordinary overhead room illumination, softly lit room and subject, natural indoor shadows",
+    "category_id": "cat-ddab1eb83ed533cb5af9a4be",
+    "order": 130,
+    "image": "lighting-017.webp"
+  },
+  {
+    "id": "lighting-018",
+    "style": "窓からの光",
+    "category": "人工光",
+    "variant": 1,
+    "prompt": "window light, directional light entering through a window from one side, rectangular window-shaped light patches on nearby surfaces, natural soft falloff",
+    "category_id": "cat-ddab1eb83ed533cb5af9a4be",
+    "order": 140,
+    "image": "lighting-018.webp"
+  },
+  {
+    "id": "lighting-019",
+    "style": "スポットライト",
+    "category": "人工光",
+    "variant": 1,
+    "prompt": "spotlight, circular spotlight centered on the subject, bright round pool of light surrounding the head and upper body, sharply defined circular illuminated area, dark unlit surroundings",
+    "category_id": "cat-ddab1eb83ed533cb5af9a4be",
+    "order": 150,
+    "image": "lighting-019.webp"
+  },
+  {
+    "id": "lighting-020",
+    "style": "ろうそくの光",
+    "category": "人工光",
+    "variant": 1,
+    "prompt": "candlelight, dim warm amber light from a nearby small candle flame, soft flickering highlights, rapid light falloff, deep surrounding shadows",
+    "category_id": "cat-ddab1eb83ed533cb5af9a4be",
+    "order": 160,
+    "image": "lighting-020.webp"
+  },
+  {
+    "id": "lighting-021",
+    "style": "ネオン光",
+    "category": "人工光",
+    "variant": 1,
+    "prompt": "neon lighting, vivid colored neon glow, luminous neon tube light, saturated colored reflections and highlights, dark surrounding tones",
+    "category_id": "cat-ddab1eb83ed533cb5af9a4be",
+    "order": 170,
+    "image": "lighting-021.webp"
+  },
+  {
+    "id": "lighting-023",
+    "style": "暖色光",
+    "category": "色彩照明",
+    "variant": 1,
+    "prompt": "warm lighting, amber and golden warm-white illumination, warm color cast across skin and surroundings, naturally shaded surfaces",
+    "category_id": "cat-1a7ab6af744d406e50a7b0f2",
+    "order": 180,
+    "image": "lighting-023.webp"
+  },
+  {
+    "id": "lighting-024",
+    "style": "寒色光",
+    "category": "色彩照明",
+    "variant": 1,
+    "prompt": "cool lighting, pale icy blue-white illumination, cool color cast across skin and surroundings, naturally shaded surfaces",
+    "category_id": "cat-1a7ab6af744d406e50a7b0f2",
+    "order": 190,
+    "image": "lighting-024.webp"
+  },
+  {
+    "id": "lighting-025",
+    "style": "赤色照明",
+    "category": "色彩照明",
+    "variant": 1,
+    "prompt": "red lighting, saturated red light illuminating the subject and surrounding surfaces, red-tinted highlights, dark red shadows",
+    "category_id": "cat-1a7ab6af744d406e50a7b0f2",
+    "order": 200,
+    "image": "lighting-025.webp"
+  },
+  {
+    "id": "lighting-026",
+    "style": "青色照明",
+    "category": "色彩照明",
+    "variant": 1,
+    "prompt": "blue lighting, saturated deep blue light illuminating the subject and surrounding surfaces, blue-tinted highlights, dark blue shadows",
+    "category_id": "cat-1a7ab6af744d406e50a7b0f2",
+    "order": 210,
+    "image": "lighting-026.webp"
+  },
+  {
+    "id": "lighting-027",
+    "style": "二色照明",
+    "category": "色彩照明",
+    "variant": 1,
+    "prompt": "two-tone lighting, contrasting cyan light from one side and magenta light from the other, distinct colored highlights on opposite sides of the face and body",
+    "category_id": "cat-1a7ab6af744d406e50a7b0f2",
+    "order": 220,
+    "image": "lighting-027.webp"
+  },
+  {
+    "id": "lighting-028",
+    "style": "光芒",
+    "category": "特殊光学表現",
+    "variant": 1,
+    "prompt": "volumetric lighting, god rays, distinct visible shafts of light passing through fine suspended haze, illuminated airborne particles, defined light beams in the surrounding space",
+    "category_id": "cat-5b5640a39ff784b9fc7814d9",
+    "order": 230,
+    "image": "lighting-028.webp"
+  },
+  {
+    "id": "lighting-029",
+    "style": "レンズフレア",
+    "category": "特殊光学表現",
+    "variant": 1,
+    "prompt": "lens flare, bright light source near the edge of the frame, optical flare streaks, translucent circular flare artifacts across the image, visible facial details",
+    "category_id": "cat-5b5640a39ff784b9fc7814d9",
+    "order": 240,
+    "image": "lighting-029.webp"
+  }
+]

@@ -1,0 +1,542 @@
+[
+  {
+    "id": "background-001",
+    "style": "リビング",
+    "category": "住宅・生活空間",
+    "variant": 1,
+    "prompt": "indoors, living room, sofa, coffee table, rug, television, curtains",
+    "category_id": "cat-8345b1d3765e0e7d7de10576",
+    "order": 10,
+    "image": "background-001.webp"
+  },
+  {
+    "id": "background-002",
+    "style": "寝室",
+    "category": "住宅・生活空間",
+    "variant": 1,
+    "prompt": "indoors, bedroom, bed with pillows and blanket, bedside table, wardrobe",
+    "category_id": "cat-8345b1d3765e0e7d7de10576",
+    "order": 20,
+    "image": "background-002.webp"
+  },
+  {
+    "id": "background-003",
+    "style": "キッチン",
+    "category": "住宅・生活空間",
+    "variant": 1,
+    "prompt": "indoors, kitchen, kitchen cabinets, countertops, sink, stove, refrigerator",
+    "category_id": "cat-8345b1d3765e0e7d7de10576",
+    "order": 30,
+    "image": "background-003.webp"
+  },
+  {
+    "id": "background-004",
+    "style": "ダイニング",
+    "category": "住宅・生活空間",
+    "variant": 1,
+    "prompt": "indoors, dining room, dining table, dining chairs, sideboard, tableware",
+    "category_id": "cat-8345b1d3765e0e7d7de10576",
+    "order": 40,
+    "image": "background-004.webp"
+  },
+  {
+    "id": "background-005",
+    "style": "浴室",
+    "category": "住宅・生活空間",
+    "variant": 1,
+    "prompt": "indoors, bathroom, tiled walls, bathtub, washbasin, mirror",
+    "category_id": "cat-8345b1d3765e0e7d7de10576",
+    "order": 50,
+    "image": "background-005.webp"
+  },
+  {
+    "id": "background-006",
+    "style": "玄関",
+    "category": "住宅・生活空間",
+    "variant": 1,
+    "prompt": "indoors, entrance hall, front door, shoe cabinet, entryway floor mat, shoes neatly arranged",
+    "category_id": "cat-8345b1d3765e0e7d7de10576",
+    "order": 60,
+    "image": "background-006.webp"
+  },
+  {
+    "id": "background-007",
+    "style": "住宅の庭",
+    "category": "住宅・生活空間",
+    "variant": 1,
+    "prompt": "outdoors, private residential garden, lawn, flower beds, garden fence, house exterior",
+    "category_id": "cat-8345b1d3765e0e7d7de10576",
+    "order": 70,
+    "image": "background-007.webp"
+  },
+  {
+    "id": "background-008",
+    "style": "バルコニー",
+    "category": "住宅・生活空間",
+    "variant": 1,
+    "prompt": "outdoors, apartment balcony, balcony railing, potted plants, exterior wall, buildings in the distance",
+    "category_id": "cat-8345b1d3765e0e7d7de10576",
+    "order": 80,
+    "image": "background-008.webp"
+  },
+  {
+    "id": "background-009",
+    "style": "教室",
+    "category": "学校",
+    "variant": 1,
+    "prompt": "indoors, classroom, rows of student desks and chairs, blackboard, teacher's desk, classroom windows",
+    "category_id": "cat-1de5ca74d1c78fb6cc8071ae",
+    "order": 90,
+    "image": "background-009.webp"
+  },
+  {
+    "id": "background-010",
+    "style": "学校の廊下",
+    "category": "学校",
+    "variant": 1,
+    "prompt": "indoors, school hallway, long corridor, classroom doors, classroom windows, lockers",
+    "category_id": "cat-1de5ca74d1c78fb6cc8071ae",
+    "order": 100,
+    "image": "background-010.webp"
+  },
+  {
+    "id": "background-011",
+    "style": "体育館",
+    "category": "学校",
+    "variant": 1,
+    "prompt": "indoors, school gymnasium, polished sports court, court markings, basketball hoops, high ceiling",
+    "category_id": "cat-1de5ca74d1c78fb6cc8071ae",
+    "order": 110,
+    "image": "background-011.webp"
+  },
+  {
+    "id": "background-012",
+    "style": "学校の屋上",
+    "category": "学校",
+    "variant": 1,
+    "prompt": "outdoors, school rooftop, rooftop fence, concrete roof surface, rooftop access door, nearby school buildings",
+    "category_id": "cat-1de5ca74d1c78fb6cc8071ae",
+    "order": 120,
+    "image": "background-012.webp"
+  },
+  {
+    "id": "background-013",
+    "style": "校庭",
+    "category": "学校",
+    "variant": 1,
+    "prompt": "outdoors, schoolyard, dirt sports field, running track, school building, soccer goal",
+    "category_id": "cat-1de5ca74d1c78fb6cc8071ae",
+    "order": 130,
+    "image": "background-013.webp"
+  },
+  {
+    "id": "background-014",
+    "style": "理科室",
+    "category": "学校",
+    "variant": 1,
+    "prompt": "indoors, school science laboratory, laboratory benches, stools, sinks, test tubes, scientific equipment",
+    "category_id": "cat-1de5ca74d1c78fb6cc8071ae",
+    "order": 140,
+    "image": "background-014.webp"
+  },
+  {
+    "id": "background-015",
+    "style": "カフェ",
+    "category": "店舗・公共施設",
+    "variant": 1,
+    "prompt": "indoors, cafe, coffee counter, espresso machine, coffee cups, small cafe tables, chairs",
+    "category_id": "cat-5daa869f1f88434fe345670e",
+    "order": 150,
+    "image": "background-015.webp"
+  },
+  {
+    "id": "background-016",
+    "style": "レストラン",
+    "category": "店舗・公共施設",
+    "variant": 1,
+    "prompt": "indoors, restaurant, dining tables with plates and cutlery, upholstered chairs, restaurant booths",
+    "category_id": "cat-5daa869f1f88434fe345670e",
+    "order": 160,
+    "image": "background-016.webp"
+  },
+  {
+    "id": "background-017",
+    "style": "コンビニ",
+    "category": "店舗・公共施設",
+    "variant": 1,
+    "prompt": "indoors, convenience store, narrow aisles, packaged snacks, refrigerated drink cases, checkout counter",
+    "category_id": "cat-5daa869f1f88434fe345670e",
+    "order": 170,
+    "image": "background-017.webp"
+  },
+  {
+    "id": "background-018",
+    "style": "スーパーマーケット",
+    "category": "店舗・公共施設",
+    "variant": 1,
+    "prompt": "indoors, supermarket, wide grocery aisles, produce bins, fruit and vegetable displays, shopping carts",
+    "category_id": "cat-5daa869f1f88434fe345670e",
+    "order": 180,
+    "image": "background-018.webp"
+  },
+  {
+    "id": "background-019",
+    "style": "書店",
+    "category": "店舗・公共施設",
+    "variant": 1,
+    "prompt": "indoors, bookstore, shelves of books for sale, book display tables, checkout desk",
+    "category_id": "cat-5daa869f1f88434fe345670e",
+    "order": 190,
+    "image": "background-019.webp"
+  },
+  {
+    "id": "background-020",
+    "style": "図書館",
+    "category": "店舗・公共施設",
+    "variant": 1,
+    "prompt": "indoors, library, tall bookshelves, reading desks, library chairs, rows of books",
+    "category_id": "cat-5daa869f1f88434fe345670e",
+    "order": 200,
+    "image": "background-020.webp"
+  },
+  {
+    "id": "background-021",
+    "style": "病室",
+    "category": "店舗・公共施設",
+    "variant": 1,
+    "prompt": "indoors, hospital room, medical bed with raised side rails, bedside medical equipment, hospital curtains, bedside cabinet",
+    "category_id": "cat-5daa869f1f88434fe345670e",
+    "order": 210,
+    "image": "background-021.webp"
+  },
+  {
+    "id": "background-022",
+    "style": "オフィス",
+    "category": "店舗・公共施設",
+    "variant": 1,
+    "prompt": "indoors, office, work desks, computer monitors, office chairs, filing cabinets, office partitions",
+    "category_id": "cat-5daa869f1f88434fe345670e",
+    "order": 220,
+    "image": "background-022.webp"
+  },
+  {
+    "id": "background-023",
+    "style": "美術館",
+    "category": "店舗・公共施設",
+    "variant": 1,
+    "prompt": "indoors, art museum gallery, framed paintings on walls, open exhibition space, display pedestals, gallery bench",
+    "category_id": "cat-5daa869f1f88434fe345670e",
+    "order": 230,
+    "image": "background-023.webp"
+  },
+  {
+    "id": "background-024",
+    "style": "ホテルのロビー",
+    "category": "店舗・公共施設",
+    "variant": 1,
+    "prompt": "indoors, hotel lobby, hotel reception desk, seating area with armchairs, luggage trolley, spacious lobby",
+    "category_id": "cat-5daa869f1f88434fe345670e",
+    "order": 240,
+    "image": "background-024.webp"
+  },
+  {
+    "id": "background-025",
+    "style": "住宅街",
+    "category": "街・交通",
+    "variant": 1,
+    "prompt": "outdoors, quiet residential street, detached houses, sidewalks, garden walls, utility poles",
+    "category_id": "cat-5632e6d9672778d8f1a4a334",
+    "order": 250,
+    "image": "background-025.webp"
+  },
+  {
+    "id": "background-026",
+    "style": "繁華街",
+    "category": "街・交通",
+    "variant": 1,
+    "prompt": "outdoors, busy urban shopping street, commercial buildings, storefronts, shop signs, pavement",
+    "category_id": "cat-5632e6d9672778d8f1a4a334",
+    "order": 260,
+    "image": "background-026.webp"
+  },
+  {
+    "id": "background-027",
+    "style": "路地裏",
+    "category": "街・交通",
+    "variant": 1,
+    "prompt": "outdoors, narrow urban alley, closely spaced building walls, pipes, service doors, narrow passage",
+    "category_id": "cat-5632e6d9672778d8f1a4a334",
+    "order": 270,
+    "image": "background-027.webp"
+  },
+  {
+    "id": "background-028",
+    "style": "都市の広場",
+    "category": "街・交通",
+    "variant": 1,
+    "prompt": "outdoors, urban public square, broad paved plaza, central fountain, surrounding buildings, benches",
+    "category_id": "cat-5632e6d9672778d8f1a4a334",
+    "order": 280,
+    "image": "background-028.webp"
+  },
+  {
+    "id": "background-029",
+    "style": "公園",
+    "category": "街・交通",
+    "variant": 1,
+    "prompt": "outdoors, city park, paved walking path, park benches, grass, leafy trees, shrubs",
+    "category_id": "cat-5632e6d9672778d8f1a4a334",
+    "order": 290,
+    "image": "background-029.webp"
+  },
+  {
+    "id": "background-030",
+    "style": "駅のホーム",
+    "category": "街・交通",
+    "variant": 1,
+    "prompt": "train station platform, railway tracks beside platform, platform edge markings, overhead platform signs, station canopy",
+    "category_id": "cat-5632e6d9672778d8f1a4a334",
+    "order": 300,
+    "image": "background-030.webp"
+  },
+  {
+    "id": "background-031",
+    "style": "電車の車内",
+    "category": "街・交通",
+    "variant": 1,
+    "prompt": "inside a passenger train, train carriage interior, rows of seats, carriage windows, overhead hand straps, central aisle",
+    "category_id": "cat-5632e6d9672778d8f1a4a334",
+    "order": 310,
+    "image": "background-031.webp"
+  },
+  {
+    "id": "background-032",
+    "style": "バスの車内",
+    "category": "街・交通",
+    "variant": 1,
+    "prompt": "inside a city bus, bus interior, passenger seats, vertical grab poles, bus windows, front windshield, central aisle",
+    "category_id": "cat-5632e6d9672778d8f1a4a334",
+    "order": 320,
+    "image": "background-032.webp"
+  },
+  {
+    "id": "background-033",
+    "style": "空港ターミナル",
+    "category": "街・交通",
+    "variant": 1,
+    "prompt": "indoors, airport terminal, airport waiting area, rows of terminal seats, departure information boards, large windows, airplanes visible outside",
+    "category_id": "cat-5632e6d9672778d8f1a4a334",
+    "order": 330,
+    "image": "background-033.webp"
+  },
+  {
+    "id": "background-034",
+    "style": "遊園地",
+    "category": "街・交通",
+    "variant": 1,
+    "prompt": "outdoors, amusement park, ferris wheel, roller coaster track, amusement rides, ticket booths, park pathways",
+    "category_id": "cat-5632e6d9672778d8f1a4a334",
+    "order": 340,
+    "image": "background-034.webp"
+  },
+  {
+    "id": "background-035",
+    "style": "森林",
+    "category": "自然・風景",
+    "variant": 1,
+    "prompt": "outdoors, forest, dense tall trees, tree trunks, forest floor, ferns, woodland path",
+    "category_id": "cat-5cbe560a1163031888ae6917",
+    "order": 350,
+    "image": "background-035.webp"
+  },
+  {
+    "id": "background-036",
+    "style": "草原",
+    "category": "自然・風景",
+    "variant": 1,
+    "prompt": "outdoors, open grassy meadow, expansive grass-covered land, gently rolling grassy hills, distant horizon",
+    "category_id": "cat-5cbe560a1163031888ae6917",
+    "order": 360,
+    "image": "background-036.webp"
+  },
+  {
+    "id": "background-037",
+    "style": "山岳地帯",
+    "category": "自然・風景",
+    "variant": 1,
+    "prompt": "outdoors, mountain landscape, rugged mountain peaks, rocky slopes, alpine terrain, mountain ridges in the distance",
+    "category_id": "cat-5cbe560a1163031888ae6917",
+    "order": 370,
+    "image": "background-037.webp"
+  },
+  {
+    "id": "background-038",
+    "style": "湖畔",
+    "category": "自然・風景",
+    "variant": 1,
+    "prompt": "outdoors, lakeside, broad still lake, shoreline, surrounding trees, distant opposite shore",
+    "category_id": "cat-5cbe560a1163031888ae6917",
+    "order": 380,
+    "image": "background-038.webp"
+  },
+  {
+    "id": "background-039",
+    "style": "川辺",
+    "category": "自然・風景",
+    "variant": 1,
+    "prompt": "outdoors, riverbank, flowing river, curved river channel, riverbank grass, rocks along the water",
+    "category_id": "cat-5cbe560a1163031888ae6917",
+    "order": 390,
+    "image": "background-039.webp"
+  },
+  {
+    "id": "background-040",
+    "style": "砂浜",
+    "category": "自然・風景",
+    "variant": 1,
+    "prompt": "outdoors, sandy beach, ocean, sandy shoreline, waves reaching the shore, sea horizon",
+    "category_id": "cat-5cbe560a1163031888ae6917",
+    "order": 400,
+    "image": "background-040.webp"
+  },
+  {
+    "id": "background-041",
+    "style": "滝",
+    "category": "自然・風景",
+    "variant": 1,
+    "prompt": "outdoors, large waterfall, water cascading down a rocky cliff, plunge pool, rocks and vegetation around the waterfall",
+    "category_id": "cat-5cbe560a1163031888ae6917",
+    "order": 410,
+    "image": "background-041.webp"
+  },
+  {
+    "id": "background-042",
+    "style": "砂漠",
+    "category": "自然・風景",
+    "variant": 1,
+    "prompt": "outdoors, desert, expansive rolling sand dunes, rippled sand, sparse desert terrain, distant horizon",
+    "category_id": "cat-5cbe560a1163031888ae6917",
+    "order": 420,
+    "image": "background-042.webp"
+  },
+  {
+    "id": "background-043",
+    "style": "雪景色",
+    "category": "自然・風景",
+    "variant": 1,
+    "prompt": "outdoors, snow-covered landscape, deep snow on the ground, snow-covered evergreen trees, snow-covered hills",
+    "category_id": "cat-5cbe560a1163031888ae6917",
+    "order": 430,
+    "image": "background-043.webp"
+  },
+  {
+    "id": "background-044",
+    "style": "花畑",
+    "category": "自然・風景",
+    "variant": 1,
+    "prompt": "outdoors, expansive flower field, dense blooming flowers, rows of colorful blossoms, narrow path through the flowers",
+    "category_id": "cat-5cbe560a1163031888ae6917",
+    "order": 440,
+    "image": "background-044.webp"
+  },
+  {
+    "id": "background-045",
+    "style": "神社",
+    "category": "伝統・ファンタジー・SF",
+    "variant": 1,
+    "prompt": "outdoors, Japanese Shinto shrine, torii gate, wooden shrine building, stone path, stone lanterns",
+    "category_id": "cat-869a28b85adb1f90c6ff3dc7",
+    "order": 450,
+    "image": "background-045.webp"
+  },
+  {
+    "id": "background-046",
+    "style": "日本庭園",
+    "category": "伝統・ファンタジー・SF",
+    "variant": 1,
+    "prompt": "outdoors, traditional Japanese garden, koi pond, ornamental rocks, trimmed pine trees, stone lantern, small arched bridge",
+    "category_id": "cat-869a28b85adb1f90c6ff3dc7",
+    "order": 460,
+    "image": "background-046.webp"
+  },
+  {
+    "id": "background-047",
+    "style": "和室",
+    "category": "伝統・ファンタジー・SF",
+    "variant": 1,
+    "prompt": "indoors, traditional Japanese tatami room, tatami mats, shoji screens, fusuma sliding doors, low wooden table, tokonoma alcove",
+    "category_id": "cat-869a28b85adb1f90c6ff3dc7",
+    "order": 470,
+    "image": "background-047.webp"
+  },
+  {
+    "id": "background-048",
+    "style": "西洋の城・大広間",
+    "category": "伝統・ファンタジー・SF",
+    "variant": 1,
+    "prompt": "indoors, medieval European castle great hall, spacious banquet chamber, large stone fireplace, long wooden banquet tables with benches, heraldic banners on stone walls, high timber ceiling",
+    "category_id": "cat-869a28b85adb1f90c6ff3dc7",
+    "order": 480,
+    "image": "background-048.webp"
+  },
+  {
+    "id": "background-049",
+    "style": "中世ヨーロッパの街",
+    "category": "伝統・ファンタジー・SF",
+    "variant": 1,
+    "prompt": "outdoors, medieval European town, cobblestone street, timber-framed houses, steep tiled roofs, stone buildings",
+    "category_id": "cat-869a28b85adb1f90c6ff3dc7",
+    "order": 490,
+    "image": "background-049.webp"
+  },
+  {
+    "id": "background-050",
+    "style": "地下ダンジョン",
+    "category": "伝統・ファンタジー・SF",
+    "variant": 1,
+    "prompt": "underground stone dungeon, enclosed stone corridors, rough stone block walls, barred iron doors, stone arches",
+    "category_id": "cat-869a28b85adb1f90c6ff3dc7",
+    "order": 500,
+    "image": "background-050.webp"
+  },
+  {
+    "id": "background-051",
+    "style": "宇宙船の船内",
+    "category": "伝統・ファンタジー・SF",
+    "variant": 1,
+    "prompt": "indoors, science fiction spaceship interior, metallic bulkheads, futuristic control consoles, mechanical panels, spacecraft windows, space visible outside",
+    "category_id": "cat-869a28b85adb1f90c6ff3dc7",
+    "order": 510,
+    "image": "background-051.webp"
+  },
+  {
+    "id": "background-052",
+    "style": "白背景",
+    "category": "シンプル背景",
+    "variant": 1,
+    "prompt": "simple background, plain white background, uniform white backdrop",
+    "category_id": "cat-c6c825541874ac3998afdaae",
+    "order": 520,
+    "image": "background-052.webp"
+  },
+  {
+    "id": "background-053",
+    "style": "カラー単色背景",
+    "category": "シンプル背景",
+    "variant": 1,
+    "prompt": "simple background, solid color background, flat pastel-colored background, single uniform color fills the entire background, seamless featureless backdrop",
+    "category_id": "cat-c6c825541874ac3998afdaae",
+    "order": 530,
+    "image": "background-053.webp"
+  },
+  {
+    "id": "background-054",
+    "style": "グラデーション背景",
+    "category": "シンプル背景",
+    "variant": 1,
+    "prompt": "simple background, smooth gradient background, seamless color transition, abstract background",
+    "category_id": "cat-c6c825541874ac3998afdaae",
+    "order": 540,
+    "image": "background-054.webp"
+  }
+]

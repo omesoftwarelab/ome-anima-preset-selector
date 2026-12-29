@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "categories": [
+    {
+      "id": "cat-6360562b52eacc88e5114fe8",
+      "name": "光の方向",
+      "order": 10
+    },
+    {
+      "id": "cat-462d9b3f6f20ee5a4f9236b2",
+      "name": "光の質",
+      "order": 20
+    },
+    {
+      "id": "cat-fb90c6b8e8231479caf00855",
+      "name": "自然光",
+      "order": 30
+    },
+    {
+      "id": "cat-ddab1eb83ed533cb5af9a4be",
+      "name": "人工光",
+      "order": 40
+    },
+    {
+      "id": "cat-1a7ab6af744d406e50a7b0f2",
+      "name": "色彩照明",
+      "order": 50
+    },
+    {
+      "id": "cat-5b5640a39ff784b9fc7814d9",
+      "name": "特殊光学表現",
+      "order": 60
+    }
+  ]
+}

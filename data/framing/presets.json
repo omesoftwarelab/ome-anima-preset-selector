@@ -1,0 +1,52 @@
+[
+  {
+    "id": "camera-013",
+    "style": "顔のアップ",
+    "category": "撮影範囲",
+    "variant": 1,
+    "prompt": "close-up, face focus, tight facial portrait, face fills the frame, cropped just below the chin",
+    "category_id": "cat-f3491c5db5c5f31a31b019f2",
+    "order": 70,
+    "image": "camera-013.webp"
+  },
+  {
+    "id": "camera-015",
+    "style": "腰から上",
+    "category": "撮影範囲",
+    "variant": 1,
+    "prompt": "waist-up, upper body, medium shot, bottom edge of frame at waist level",
+    "category_id": "cat-f3491c5db5c5f31a31b019f2",
+    "order": 80,
+    "image": "camera-015.webp"
+  },
+  {
+    "id": "camera-016",
+    "style": "太ももから上",
+    "category": "撮影範囲",
+    "variant": 1,
+    "prompt": "cowboy shot, medium full shot, framing from mid-thigh upward",
+    "category_id": "cat-f3491c5db5c5f31a31b019f2",
+    "order": 90,
+    "image": "camera-016.webp"
+  },
+  {
+    "id": "camera-017",
+    "style": "全身",
+    "category": "撮影範囲",
+    "variant": 1,
+    "prompt": "full body, head-to-toe view, entire figure inside the frame, visible space above the head and below the feet",
+    "category_id": "cat-f3491c5db5c5f31a31b019f2",
+    "order": 100,
+    "image": "camera-017.webp"
+  },
+  {
+    "id": "camera-018",
+    "style": "引きの構図",
+    "category": "撮影範囲",
+    "variant": 1,
+    "prompt": "long shot, wide shot, small full-body figure, figure occupying approximately one-third of the image height, broad view of surroundings",
+    "category_id": "cat-f3491c5db5c5f31a31b019f2",
+    "order": 110,
+    "image": "camera-018.webp"
+  }
+]

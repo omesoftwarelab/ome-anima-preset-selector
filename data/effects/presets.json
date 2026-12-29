@@ -1,0 +1,32 @@
+[
+  {
+    "id": "effects-001",
+    "style": "広角遠近表現",
+    "category": "遠近・投影",
+    "variant": 1,
+    "prompt": "wide-angle lens",
+    "category_id": "cat-5a67d46e0c8777abe342b855",
+    "order": 10,
+    "image": "effects-001.webp"
+  },
+  {
+    "id": "effects-002",
+    "style": "魚眼レンズ",
+    "category": "遠近・投影",
+    "variant": 1,
+    "prompt": "fisheye lens",
+    "category_id": "cat-5a67d46e0c8777abe342b855",
+    "order": 20,
+    "image": "effects-002.webp"
+  },
+  {
+    "id": "effects-003",
+    "style": "アイソメトリック視点",
+    "category": "遠近・投影",
+    "variant": 1,
+    "prompt": "isometric view, orthographic projection",
+    "category_id": "cat-5a67d46e0c8777abe342b855",
+    "order": 30,
+    "image": "effects-003.webp"
+  }
+]
