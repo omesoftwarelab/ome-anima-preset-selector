@@ -10,9 +10,9 @@ NODE_DISPLAY_NAME_MAPPINGS = {
     for key in NODE_CLASS_MAPPINGS
 }
 NODE_CLASS_MAPPINGS["AnimaPromptBuilder"] = AnimaPromptBuilder
-NODE_DISPLAY_NAME_MAPPINGS["AnimaPromptBuilder"] = "OME Anima Basic Prompt Builder"
+NODE_DISPLAY_NAME_MAPPINGS["AnimaPromptBuilder"] = "OME Anima Basic Preset Selector"
 NODE_CLASS_MAPPINGS["AnimaIntegratedPromptBuilder"] = AnimaIntegratedPromptBuilder
-NODE_DISPLAY_NAME_MAPPINGS["AnimaIntegratedPromptBuilder"] = "OME Anima Prompt Builder"
+NODE_DISPLAY_NAME_MAPPINGS["AnimaIntegratedPromptBuilder"] = "OME Anima Preset Selector"
 WEB_DIRECTORY = "./js"
 
 # Migrate each catalogue independently; malformed files remain untouched and can be repaired.

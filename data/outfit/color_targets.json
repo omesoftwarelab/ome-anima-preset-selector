@@ -1366,6 +1366,30 @@
           }
         ]
       }
+    ],
+    "outfit-7920ee1b9a7e4b969d7746b440e1629a": [
+      {
+        "id": "target-fd63a912-6bf9-4120-a580-11e3fd432b11",
+        "label": "パジャマ",
+        "bindings": [
+          {
+            "tag": "pajamas",
+            "template": "{color} pajamas"
+          }
+        ]
+      }
+    ],
+    "outfit-b3dd68959d884f60a9f4127cdce36fbb": [
+      {
+        "id": "target-803b4e15-17c2-4668-b463-843eb2a47ad6",
+        "label": "もこもこのパジャマ",
+        "bindings": [
+          {
+            "tag": "fluffy pajamas",
+            "template": "{color} fluffy pajamas"
+          }
+        ]
+      }
     ]
   }
 }

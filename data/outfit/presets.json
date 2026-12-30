@@ -378,5 +378,25 @@
     "category_id": "cat-9552ade79fe32f5f4508cdb6",
     "order": 380,
     "image": "outfit-040.webp"
+  },
+  {
+    "id": "outfit-7920ee1b9a7e4b969d7746b440e1629a",
+    "style": "パジャマ",
+    "prompt": "pajamas",
+    "variant": 1,
+    "category": "パジャマ",
+    "category_id": "cat-52c41275bbc54499a31a06ce73ca3644",
+    "image": "outfit-7920ee1b9a7e4b969d7746b440e1629a.webp",
+    "order": 390
+  },
+  {
+    "id": "outfit-b3dd68959d884f60a9f4127cdce36fbb",
+    "style": "もこもこのパジャマ",
+    "prompt": "fluffy pajamas",
+    "variant": 1,
+    "category": "パジャマ",
+    "category_id": "cat-52c41275bbc54499a31a06ce73ca3644",
+    "image": "outfit-b3dd68959d884f60a9f4127cdce36fbb.webp",
+    "order": 400
   }
 ]

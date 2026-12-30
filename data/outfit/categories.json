@@ -30,6 +30,11 @@
       "id": "cat-9552ade79fe32f5f4508cdb6",
       "name": "伝統衣装",
       "order": 60
+    },
+    {
+      "id": "cat-52c41275bbc54499a31a06ce73ca3644",
+      "name": "パジャマ",
+      "order": 70
     }
   ]
 }

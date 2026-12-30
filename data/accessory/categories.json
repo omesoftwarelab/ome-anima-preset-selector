@@ -35,6 +35,21 @@
       "id": "cat-a0b14782d75fe8f8ca6a561c",
       "name": "バッグ",
       "order": 70
+    },
+    {
+      "id": "cat-3392311c6c7d4bd4bf7f0b30a2de2826",
+      "name": "腕時計",
+      "order": 80
+    },
+    {
+      "id": "cat-26d52be2833e4f5aa07c3b415554ec1f",
+      "name": "指輪",
+      "order": 90
+    },
+    {
+      "id": "cat-173772705c9a4c3898a29865c0fe84ba",
+      "name": "腕輪",
+      "order": 100
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 [日本語](README.ja.md)
 
-A visual prompt builder for Anima in ComfyUI. Browse image-based presets, combine them with your own text, and preview the resulting prompt before generating an image.
+A visual preset selector for Anima in ComfyUI. Browse image-based presets, combine them with your own text, and preview the resulting prompt before generating an image.
 
 ## Features
 
@@ -48,12 +48,12 @@ An image generation model such as [Anima](https://huggingface.co/circlestone-lab
 
 ## Usage
 
-1. Add **OME Anima Prompt Builder** from the **OME Anima** node category.
+1. Add **OME Anima Preset Selector** from the **OME Anima** node category.
 2. Enter quality tags and character descriptions, then select the desired presets. Unselected groups are omitted.
 3. Optionally configure clothing and accessory colors and enter natural-language descriptions.
 4. Review the live prompt and connect the `prompt` output to a string input, such as CLIP Text Encode.
 
-Standalone preset selector nodes and **OME Anima Basic Prompt Builder** are also available.
+Standalone preset selector nodes and **OME Anima Basic Preset Selector** are also available.
 
 ## Data management
 

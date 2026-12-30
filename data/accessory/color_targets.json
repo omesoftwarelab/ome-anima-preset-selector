@@ -352,6 +352,42 @@
           }
         ]
       }
+    ],
+    "accessory-ddab55d58cab47e1ab0f0b50663d61c0": [
+      {
+        "id": "target-564ac4c7-7af4-43ca-8295-49dc473f56f3",
+        "label": "腕時計",
+        "bindings": [
+          {
+            "tag": "wristwatch",
+            "template": "{color} wristwatch"
+          }
+        ]
+      }
+    ],
+    "accessory-7022506354a3452e96a18df86d38226f": [
+      {
+        "id": "target-a597a993-0759-48cb-a6e7-f571119b044a",
+        "label": "指輪",
+        "bindings": [
+          {
+            "tag": "ring",
+            "template": "{color} ring"
+          }
+        ]
+      }
+    ],
+    "accessory-475550ab852d4bd38046899839ae2aeb": [
+      {
+        "id": "target-524d9460-a6ff-47e8-ba96-86ecd4ac20c4",
+        "label": "腕輪",
+        "bindings": [
+          {
+            "tag": "bracelet",
+            "template": "{color} bracelet"
+          }
+        ]
+      }
     ]
   }
 }

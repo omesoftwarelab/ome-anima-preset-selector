@@ -258,5 +258,35 @@
     "image": "accessory-026.webp",
     "category_id": "cat-a0b14782d75fe8f8ca6a561c",
     "order": 260
+  },
+  {
+    "id": "accessory-ddab55d58cab47e1ab0f0b50663d61c0",
+    "style": "腕時計",
+    "prompt": "wristwatch",
+    "variant": 1,
+    "category": "腕時計",
+    "category_id": "cat-3392311c6c7d4bd4bf7f0b30a2de2826",
+    "image": "accessory-ddab55d58cab47e1ab0f0b50663d61c0.webp",
+    "order": 270
+  },
+  {
+    "id": "accessory-7022506354a3452e96a18df86d38226f",
+    "style": "指輪",
+    "prompt": "ring",
+    "variant": 1,
+    "category": "指輪",
+    "category_id": "cat-26d52be2833e4f5aa07c3b415554ec1f",
+    "image": "accessory-7022506354a3452e96a18df86d38226f.webp",
+    "order": 280
+  },
+  {
+    "id": "accessory-475550ab852d4bd38046899839ae2aeb",
+    "style": "腕輪",
+    "prompt": "bracelet",
+    "variant": 1,
+    "category": "腕輪",
+    "category_id": "cat-173772705c9a4c3898a29865c0fe84ba",
+    "image": "accessory-475550ab852d4bd38046899839ae2aeb.webp",
+    "order": 290
   }
 ]

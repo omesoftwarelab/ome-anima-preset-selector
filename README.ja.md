@@ -48,12 +48,12 @@ git clone https://github.com/omesoftwarelab/ome-anima-preset-selector.git
 
 ## 使い方
 
-1. ノードカテゴリ **OME Anima** から **OME Anima Prompt Builder** を追加します。
+1. ノードカテゴリ **OME Anima** から **OME Anima Preset Selector** を追加します。
 2. 品質タグと人物・容姿を入力し、必要なプリセットを選択します。未選択の項目は省略されます。
 3. 必要に応じて衣装・装飾品の色や自然文を指定します。
 4. 生成プロンプト欄で結果を確認し、`prompt` 出力を CLIP Text Encode などの文字列入力につなぎます。
 
-個別のプリセット選択ノードと **OME Anima Basic Prompt Builder** も利用できます。
+個別のプリセット選択ノードと **OME Anima Basic Preset Selector** も利用できます。
 
 ## データ管理
 
