@@ -328,5 +328,295 @@
     "category_id": "cat-f4664aff6e90f4f81ed6d17a",
     "order": 330,
     "image": "pose-040.webp"
+  },
+  {
+    "id": "pose-041",
+    "style": "体操1",
+    "category": "体操・ストレッチ",
+    "variant": 1,
+    "prompt": "standing, stretching, arms above head, standing on tiptoes",
+    "category_id": "cat-d81ca1eab31f28ce7fa77cc0",
+    "order": 340,
+    "image": "pose-041.webp"
+  },
+  {
+    "id": "pose-042",
+    "style": "体操2",
+    "category": "体操・ストレッチ",
+    "variant": 1,
+    "prompt": "standing, bending forward, straight legs, hands reaching toward toes",
+    "category_id": "cat-d81ca1eab31f28ce7fa77cc0",
+    "order": 350,
+    "image": "pose-042.webp"
+  },
+  {
+    "id": "pose-043",
+    "style": "体操3",
+    "category": "体操・ストレッチ",
+    "variant": 1,
+    "prompt": "standing, leaning back, arched back, arms above head",
+    "category_id": "cat-d81ca1eab31f28ce7fa77cc0",
+    "order": 360,
+    "image": "pose-043.webp"
+  },
+  {
+    "id": "pose-044",
+    "style": "体操4",
+    "category": "体操・ストレッチ",
+    "variant": 1,
+    "prompt": "standing, side bend, one arm above head, leaning sideways",
+    "category_id": "cat-d81ca1eab31f28ce7fa77cc0",
+    "order": 370,
+    "image": "pose-044.webp"
+  },
+  {
+    "id": "pose-045",
+    "style": "体操5",
+    "category": "体操・ストレッチ",
+    "variant": 1,
+    "prompt": "standing, twisting torso, feet apart, arms outstretched",
+    "category_id": "cat-d81ca1eab31f28ce7fa77cc0",
+    "order": 380,
+    "image": "pose-045.webp"
+  },
+  {
+    "id": "pose-046",
+    "style": "体操6",
+    "category": "体操・ストレッチ",
+    "variant": 1,
+    "prompt": "standing, arms outstretched, arms horizontal, t-pose",
+    "category_id": "cat-d81ca1eab31f28ce7fa77cc0",
+    "order": 390,
+    "image": "pose-046.webp"
+  },
+  {
+    "id": "pose-047",
+    "style": "体操7",
+    "category": "体操・ストレッチ",
+    "variant": 1,
+    "prompt": "standing, arm behind head, bent elbow, holding elbow with opposite hand",
+    "category_id": "cat-d81ca1eab31f28ce7fa77cc0",
+    "order": 400,
+    "image": "pose-047.webp"
+  },
+  {
+    "id": "pose-048",
+    "style": "体操8",
+    "category": "体操・ストレッチ",
+    "variant": 1,
+    "prompt": "standing, feet together, knees bent, hands on knees",
+    "category_id": "cat-d81ca1eab31f28ce7fa77cc0",
+    "order": 410,
+    "image": "pose-048.webp"
+  },
+  {
+    "id": "pose-049",
+    "style": "体操9",
+    "category": "体操・ストレッチ",
+    "variant": 1,
+    "prompt": "squatting, feet apart, knees bent, arms extended forward",
+    "category_id": "cat-d81ca1eab31f28ce7fa77cc0",
+    "order": 420,
+    "image": "pose-049.webp"
+  },
+  {
+    "id": "pose-050",
+    "style": "体操10",
+    "category": "体操・ストレッチ",
+    "variant": 1,
+    "prompt": "standing on one leg, other knee raised, holding raised knee with both hands",
+    "category_id": "cat-d81ca1eab31f28ce7fa77cc0",
+    "order": 430,
+    "image": "pose-050.webp"
+  },
+  {
+    "id": "pose-051",
+    "style": "体操11",
+    "category": "体操・ストレッチ",
+    "variant": 1,
+    "prompt": "sitting, legs together, legs extended forward, bending forward, reaching for toes",
+    "category_id": "cat-d81ca1eab31f28ce7fa77cc0",
+    "order": 440,
+    "image": "pose-051.webp"
+  },
+  {
+    "id": "pose-052",
+    "style": "体操12",
+    "category": "体操・ストレッチ",
+    "variant": 2,
+    "prompt": "sitting on floor, wide straddle, spread legs, straight legs, leaning forward, hands on floor",
+    "category_id": "cat-d81ca1eab31f28ce7fa77cc0",
+    "order": 450,
+    "image": "pose-052.webp"
+  },
+  {
+    "id": "pose-053",
+    "style": "体操13",
+    "category": "体操・ストレッチ",
+    "variant": 1,
+    "prompt": "sitting, spread legs, straight legs, leaning sideways toward one leg, arm above head",
+    "category_id": "cat-d81ca1eab31f28ce7fa77cc0",
+    "order": 460,
+    "image": "pose-053.webp"
+  },
+  {
+    "id": "pose-054",
+    "style": "体操14",
+    "category": "体操・ストレッチ",
+    "variant": 1,
+    "prompt": "sitting, butterfly stretch, soles together, knees bent outward, holding feet",
+    "category_id": "cat-d81ca1eab31f28ce7fa77cc0",
+    "order": 470,
+    "image": "pose-054.webp"
+  },
+  {
+    "id": "pose-055",
+    "style": "体操15",
+    "category": "体操・ストレッチ",
+    "variant": 1,
+    "prompt": "lying on back, knees drawn to chest, hugging both knees",
+    "category_id": "cat-d81ca1eab31f28ce7fa77cc0",
+    "order": 480,
+    "image": "pose-055.webp"
+  },
+  {
+    "id": "pose-056",
+    "style": "体操16",
+    "category": "体操・ストレッチ",
+    "variant": 1,
+    "prompt": "lying on back, arms outstretched, knees bent, both knees lowered to one side, twisting waist",
+    "category_id": "cat-d81ca1eab31f28ce7fa77cc0",
+    "order": 490,
+    "image": "pose-056.webp"
+  },
+  {
+    "id": "pose-057",
+    "style": "体操17",
+    "category": "体操・ストレッチ",
+    "variant": 1,
+    "prompt": "lying on back, both legs raised vertically, straight legs, arms at sides",
+    "category_id": "cat-d81ca1eab31f28ce7fa77cc0",
+    "order": 500,
+    "image": "pose-057.webp"
+  },
+  {
+    "id": "pose-058",
+    "style": "うつ伏せで頬杖",
+    "category": "その他の姿勢",
+    "variant": 1,
+    "prompt": "lying on stomach, upper body raised, elbows on floor, forearms on floor",
+    "category_id": "cat-3c28e960f4d876bb13dadded",
+    "order": 510,
+    "image": "pose-058.webp"
+  },
+  {
+    "id": "pose-059",
+    "style": "体操18",
+    "category": "体操・ストレッチ",
+    "variant": 1,
+    "prompt": "tree pose, standing on one leg, other foot against inner thigh, knee pointing sideways, palms together",
+    "category_id": "cat-d81ca1eab31f28ce7fa77cc0",
+    "order": 520,
+    "image": "pose-059.webp"
+  },
+  {
+    "id": "pose-060",
+    "style": "体操19",
+    "category": "体操・ストレッチ",
+    "variant": 1,
+    "prompt": "triangle pose, standing, wide stance, straight legs, bending sideways, one hand reaching toward ankle, other arm raised vertically",
+    "category_id": "cat-d81ca1eab31f28ce7fa77cc0",
+    "order": 530,
+    "image": "pose-060.webp"
+  },
+  {
+    "id": "pose-061",
+    "style": "体操20",
+    "category": "体操・ストレッチ",
+    "variant": 1,
+    "prompt": "warrior iii pose, standing on one leg, torso horizontal, other leg extended backward horizontally, arms extended forward",
+    "category_id": "cat-d81ca1eab31f28ce7fa77cc0",
+    "order": 540,
+    "image": "pose-061.webp"
+  },
+  {
+    "id": "pose-062",
+    "style": "体操21",
+    "category": "体操・ストレッチ",
+    "variant": 1,
+    "prompt": "on all fours, hands and knees on floor, rounded back, head lowered",
+    "category_id": "cat-d81ca1eab31f28ce7fa77cc0",
+    "order": 550,
+    "image": "pose-062.webp"
+  },
+  {
+    "id": "pose-063",
+    "style": "体操22",
+    "category": "体操・ストレッチ",
+    "variant": 1,
+    "prompt": "child's pose, kneeling, sitting on heels, torso folded forward, forehead on floor, arms extended forward",
+    "category_id": "cat-d81ca1eab31f28ce7fa77cc0",
+    "order": 560,
+    "image": "pose-063.webp"
+  },
+  {
+    "id": "pose-064",
+    "style": "体操23",
+    "category": "体操・ストレッチ",
+    "variant": 1,
+    "prompt": "plank, forearms and toes on floor, elbows beneath shoulders, body straight and horizontal",
+    "category_id": "cat-d81ca1eab31f28ce7fa77cc0",
+    "order": 570,
+    "image": "pose-064.webp"
+  },
+  {
+    "id": "pose-065",
+    "style": "体操24",
+    "category": "体操・ストレッチ",
+    "variant": 2,
+    "prompt": "kneeling on floor, leaning sideways, one hand on floor, other arm raised above head",
+    "category_id": "cat-d81ca1eab31f28ce7fa77cc0",
+    "order": 580,
+    "image": "pose-065.webp"
+  },
+  {
+    "id": "pose-066",
+    "style": "体操25",
+    "category": "体操・ストレッチ",
+    "variant": 2,
+    "prompt": "side split, straddle split, sitting on floor, straight legs, legs spread horizontally, upright torso",
+    "category_id": "cat-d81ca1eab31f28ce7fa77cc0",
+    "order": 590,
+    "image": "pose-066.webp"
+  },
+  {
+    "id": "pose-067",
+    "style": "体操26",
+    "category": "体操・ストレッチ",
+    "variant": 1,
+    "prompt": "backbend, wheel pose, hands and feet on floor, hips raised, deeply arched back, head upside down",
+    "category_id": "cat-d81ca1eab31f28ce7fa77cc0",
+    "order": 600,
+    "image": "pose-067.webp"
+  },
+  {
+    "id": "pose-068",
+    "style": "体操27",
+    "category": "体操・ストレッチ",
+    "variant": 1,
+    "prompt": "on all fours, both hands and one knee on floor, other leg extended straight backward and raised horizontally",
+    "category_id": "cat-d81ca1eab31f28ce7fa77cc0",
+    "order": 610,
+    "image": "pose-068.webp"
+  },
+  {
+    "id": "pose-069",
+    "style": "体操28",
+    "category": "体操・ストレッチ",
+    "variant": 2,
+    "prompt": "on all fours, three-quarter view, hands on floor, one knee on floor, other knee raised sideways, bent leg",
+    "category_id": "cat-d81ca1eab31f28ce7fa77cc0",
+    "order": 620,
+    "image": "pose-069.webp"
   }
 ]

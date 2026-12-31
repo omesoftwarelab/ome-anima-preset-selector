@@ -30,6 +30,11 @@
       "id": "cat-f4664aff6e90f4f81ed6d17a",
       "name": "演出的なポーズ",
       "order": 60
+    },
+    {
+      "id": "cat-d81ca1eab31f28ce7fa77cc0",
+      "name": "体操・ストレッチ",
+      "order": 70
     }
   ]
 }
